@@ -11,7 +11,7 @@ lineas:
       - "Earthquake-resistant design and energy-balance methods"
       - "Structural damage monitoring using dynamic techniques"
       - "Structures with passive control systems"
-    grupos: ["Seismic Engineering Research Group: Soil and Structural Dynamics", "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)"]
+    grupos: [{nombre: "Seismic Engineering Research Group: Soil and Structural Dynamics", url: "https://www.upm.es/recursosidi/en/map/en_seismic-engineering-soil-and-structural-dynamics/"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)", url: "https://simula.industriales.upm.es/en/"}]
   - titulo: "Acoustic engineering"
     corto: "Acoustics"
     temas:
@@ -21,7 +21,7 @@ lineas:
       - "Electroacoustics and acoustic metrology"
       - "Instrumentation and virtual instrumentation"
       - "Audio signal processing"
-    grupos: ["Instrumentation and Applied Acoustics Research Group (i2a2)"]
+    grupos: [{nombre: "Instrumentation and Applied Acoustics Research Group (i2a2)", url: "https://blogs.upm.es/i2a2/"}]
   - titulo: "Manufacturing engineering"
     corto: "Manufacturing"
     temas:
@@ -31,7 +31,7 @@ lineas:
       - "Metal additive manufacturing"
       - "Concurrent engineering, information modelling and CAD/CAM/CAE/PLM integration"
       - "Lean manufacturing, MES, productivity and KPIs"
-    grupos: ["Manufacturing Engineering Research Group"]
+    grupos: [{nombre: "Manufacturing Engineering Research Group", url: "https://fabricacion.industriales.upm.es/"}]
   - titulo: "Vehicle and transport engineering"
     corto: "Vehicles and transport"
     temas:
@@ -43,7 +43,7 @@ lineas:
       - "Railway rolling stock and vehicle-infrastructure interaction"
       - "Intelligent railway control, command and signalling systems"
       - "Railway electrification"
-    grupos: ["University Institute for Automobile Research (INSIA)", "CITEF – Railway Technologies Research Centre", "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)"]
+    grupos: [{nombre: "University Institute for Automobile Research (INSIA)", url: "https://insia-upm.es/en/"}, {nombre: "CITEF – Railway Technologies Research Centre"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)", url: "https://simula.industriales.upm.es/en/"}]
   - titulo: "Machine engineering and product development"
     corto: "Machines and product"
     temas:
@@ -53,7 +53,7 @@ lineas:
       - "Design and manufacturing with plastics"
       - "Biomechanics and maintenance"
       - "Mechanical energy storage and history of machines"
-    grupos: ["Machine Engineering Research Group (GI-IM)", "Biomechanical Analysis Research Group"]
+    grupos: [{nombre: "Machine Engineering Research Group (GI-IM)"}, {nombre: "Biomechanical Analysis Research Group"}]
   - titulo: "Laser engineering and applications"
     corto: "Laser"
     temas:
@@ -63,4 +63,4 @@ lineas:
       - "Laser processing for photovoltaic devices"
       - "Micro/nanophotonics, biophotonics and biosensors"
       - "Advanced optical characterisation and remote sensing"
-    grupos: ["Laser Centre", "Optics, Photonics and Biophotonics Research Group"]
+    grupos: [{nombre: "Laser Centre", url: "https://blogs.upm.es/centrolaserupm/en/"}, {nombre: "Optics, Photonics and Biophotonics Research Group"}]

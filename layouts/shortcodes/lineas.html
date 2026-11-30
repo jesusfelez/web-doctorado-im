@@ -6,7 +6,7 @@
     <h3>{{ $l.titulo }}</h3>
     {{ with $l.descripcion }}<p>{{ . }}</p>{{ end }}
     <ul>{{ range $l.temas }}<li>{{ . }}</li>{{ end }}</ul>
-    {{ with $l.grupos }}<p class="mini"><strong>{{ i18n "gruposCentros" }}</strong> {{ delimit . ", " }}</p>{{ end }}
+    {{ with $l.grupos }}<p class="mini"><strong>{{ i18n "gruposCentros" }}</strong> {{ range $i, $g := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $g }}{{ with $g.url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $g.nombre }}</a>{{ else }}{{ $g.nombre }}{{ end }}{{ else }}{{ $g }}{{ end }}{{ end }}</p>{{ end }}
   </div>
 {{ end }}
 </div>

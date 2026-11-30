@@ -11,7 +11,7 @@ lineas:
       - "Diseño sismorresistente y métodos de balance energético"
       - "Monitorización del daño estructural mediante técnicas dinámicas"
       - "Estructuras con sistemas de control pasivo"
-    grupos: ["GI Ingeniería Sísmica: Dinámica de Suelos y Estructuras", "GI Modelado y Simulación en Ingeniería Mecánica"]
+    grupos: [{nombre: "GI Ingeniería Sísmica: Dinámica de Suelos y Estructuras", url: "https://www.upm.es/recursosidi/map/ingenieria-sismica-dinamica-de-suelos-y-estructuras/"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica", url: "https://simula.industriales.upm.es/"}]
   - titulo: "Ingeniería acústica"
     corto: "Acústica"
     temas:
@@ -21,7 +21,7 @@ lineas:
       - "Electroacústica y metrología acústica"
       - "Instrumentación e instrumentación virtual"
       - "Procesado de señales de audio"
-    grupos: ["GI Instrumentación y Acústica Aplicada (i2a2)"]
+    grupos: [{nombre: "GI Instrumentación y Acústica Aplicada (i2a2)", url: "https://blogs.upm.es/i2a2/"}]
   - titulo: "Ingeniería de fabricación"
     corto: "Fabricación"
     temas:
@@ -31,7 +31,7 @@ lineas:
       - "Fabricación aditiva metálica"
       - "Ingeniería concurrente, modelado de la información e integración CAD/CAM/CAE/PLM"
       - "Lean manufacturing, MES, productividad y KPI"
-    grupos: ["GI Ingeniería de Fabricación"]
+    grupos: [{nombre: "GI Ingeniería de Fabricación", url: "https://fabricacion.industriales.upm.es/"}]
   - titulo: "Ingeniería de vehículos y transportes"
     corto: "Vehículos y transportes"
     temas:
@@ -43,7 +43,7 @@ lineas:
       - "Material rodante ferroviario e interacción vehículo-infraestructura"
       - "Sistemas inteligentes de control, mando y señalización ferroviaria"
       - "Electrificación ferroviaria"
-    grupos: ["Instituto Universitario de Investigación del Automóvil (INSIA)", "CITEF", "GI Modelado y Simulación en Ingeniería Mecánica"]
+    grupos: [{nombre: "Instituto Universitario de Investigación del Automóvil (INSIA)", url: "https://insia-upm.es/"}, {nombre: "CITEF"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica", url: "https://simula.industriales.upm.es/"}]
   - titulo: "Ingeniería de máquinas y desarrollo de productos"
     corto: "Máquinas y producto"
     temas:
@@ -53,7 +53,7 @@ lineas:
       - "Diseño y fabricación con plásticos"
       - "Biomecánica y mantenimiento"
       - "Almacenamiento de energía mecánica e historia de las máquinas"
-    grupos: ["GI Ingeniería de Máquinas (GI-IM)", "GI Análisis Biomecánico"]
+    grupos: [{nombre: "GI Ingeniería de Máquinas (GI-IM)"}, {nombre: "GI Análisis Biomecánico"}]
   - titulo: "Ingeniería y aplicaciones del láser"
     corto: "Láser"
     temas:
@@ -63,4 +63,4 @@ lineas:
       - "Procesado láser para dispositivos fotovoltaicos"
       - "Micro/nanofotónica, biofotónica y biosensores"
       - "Caracterización óptica avanzada y detección remota"
-    grupos: ["Centro Láser", "GI Óptica, Fotónica y Biofotónica"]
+    grupos: [{nombre: "Centro Láser", url: "https://blogs.upm.es/centrolaserupm/"}, {nombre: "GI Óptica, Fotónica y Biofotónica"}]

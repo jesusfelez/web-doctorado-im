@@ -55,7 +55,7 @@ collections:
               - { name: "corto", label: "Nombre corto", widget: "string" }
               - { name: "descripcion", label: "Descripción breve", widget: "text", required: false }
               - { name: "temas", label: "Temas", widget: "list", field: { name: "tema", label: "Tema", widget: "string" } }
-              - { name: "grupos", label: "Grupos y centros", widget: "list", required: false, field: { name: "grupo", label: "Grupo", widget: "string" } }
+              - { name: "grupos", label: "Grupos y centros", widget: "list", required: false, fields: [{ name: "nombre", label: "Grupo", widget: "string" }, { name: "url", label: "Web (opcional)", widget: "string", required: false }] }
 
       - name: "portada"
         label: "Portada"
@@ -169,7 +169,7 @@ collections:
               - { name: "corto", label: "Short name", widget: "string" }
               - { name: "descripcion", label: "Short description", widget: "text", required: false }
               - { name: "temas", label: "Topics", widget: "list", field: { name: "tema", label: "Topic", widget: "string" } }
-              - { name: "grupos", label: "Groups and centres", widget: "list", required: false, field: { name: "grupo", label: "Group", widget: "string" } }
+              - { name: "grupos", label: "Groups and centres", widget: "list", required: false, fields: [{ name: "nombre", label: "Group", widget: "string" }, { name: "url", label: "Website (opcional)", widget: "string", required: false }] }
 
       - name: "comisiones_en"
         label: "Comisión Académica (inglés)"
