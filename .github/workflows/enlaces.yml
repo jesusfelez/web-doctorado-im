@@ -1,0 +1,46 @@
+# Comprueba todos los enlaces de la web el día 1 de cada mes y abre un aviso (issue) si hay enlaces rotos
+name: Comprobar enlaces
+
+on:
+  schedule:
+    - cron: "30 5 1 * *"   # día 1 de cada mes, 06:30 (hora de Madrid en invierno)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.139.4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Hugo
+        run: |
+          wget -q -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i ${{ runner.temp }}/hugo.deb
+      - name: Generar la web desde el Excel
+        run: |
+          pip install --quiet openpyxl pyyaml
+          python3 scripts/datos_excel.py importar
+          hugo --quiet
+      - name: Comprobar enlaces
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 8 --timeout 30 --max-retries 2
+            --accept 200..=299,403,429
+            --exclude-mail
+            './public/**/*.html'
+          output: ./informe-enlaces.md
+          fail: false
+      - name: Abrir aviso si hay enlaces rotos
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Enlaces rotos en la web (${{ github.run_id }})"
+          content-filepath: ./informe-enlaces.md
+          labels: enlaces-rotos
