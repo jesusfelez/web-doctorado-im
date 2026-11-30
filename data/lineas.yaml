@@ -11,7 +11,7 @@ lineas:
       - "Diseño sismorresistente y métodos de balance energético"
       - "Monitorización del daño estructural mediante técnicas dinámicas"
       - "Estructuras con sistemas de control pasivo"
-    grupos: [{nombre: "GI Ingeniería Sísmica: Dinámica de Suelos y Estructuras", url: "https://www.upm.es/recursosidi/map/ingenieria-sismica-dinamica-de-suelos-y-estructuras/"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica", url: "https://simula.industriales.upm.es/"}]
+    grupos: [{nombre: "GI Ingeniería Sísmica: Dinámica de Suelos y Estructuras", url: "https://www.upm.es/recursosidi/map/ingenieria-sismica-dinamica-de-suelos-y-estructuras/"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica (gSyM)", url: "https://simula.industriales.upm.es/"}]
   - titulo: "Ingeniería acústica"
     corto: "Acústica"
     temas:
@@ -43,7 +43,7 @@ lineas:
       - "Material rodante ferroviario e interacción vehículo-infraestructura"
       - "Sistemas inteligentes de control, mando y señalización ferroviaria"
       - "Electrificación ferroviaria"
-    grupos: [{nombre: "Instituto Universitario de Investigación del Automóvil (INSIA)", url: "https://insia-upm.es/"}, {nombre: "CITEF"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica", url: "https://simula.industriales.upm.es/"}]
+    grupos: [{nombre: "Instituto Universitario de Investigación del Automóvil (INSIA)", url: "https://insia-upm.es/"}, {nombre: "CITEF"}, {nombre: "GI Modelado y Simulación en Ingeniería Mecánica (gSyM)", url: "https://simula.industriales.upm.es/"}]
   - titulo: "Ingeniería de máquinas y desarrollo de productos"
     corto: "Máquinas y producto"
     temas:
