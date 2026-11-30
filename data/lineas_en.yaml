@@ -11,7 +11,7 @@ lineas:
       - "Earthquake-resistant design and energy-balance methods"
       - "Structural damage monitoring using dynamic techniques"
       - "Structures with passive control systems"
-    grupos: [{nombre: "Seismic Engineering Research Group: Soil and Structural Dynamics", url: "https://www.upm.es/recursosidi/en/map/en_seismic-engineering-soil-and-structural-dynamics/"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)", url: "https://simula.industriales.upm.es/en/"}]
+    grupos: [{nombre: "Seismic Engineering Research Group: Soil and Structural Dynamics", url: "https://www.upm.es/recursosidi/en/map/en_seismic-engineering-soil-and-structural-dynamics/"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gMSME)", url: "https://simula.industriales.upm.es/en/"}]
   - titulo: "Acoustic engineering"
     corto: "Acoustics"
     temas:
@@ -43,7 +43,7 @@ lineas:
       - "Railway rolling stock and vehicle-infrastructure interaction"
       - "Intelligent railway control, command and signalling systems"
       - "Railway electrification"
-    grupos: [{nombre: "University Institute for Automobile Research (INSIA)", url: "https://insia-upm.es/en/"}, {nombre: "CITEF – Railway Technologies Research Centre"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)", url: "https://simula.industriales.upm.es/en/"}]
+    grupos: [{nombre: "University Institute for Automobile Research (INSIA)", url: "https://insia-upm.es/en/"}, {nombre: "CITEF – Railway Technologies Research Centre"}, {nombre: "Modelling and Simulation in Mechanical Engineering Research Group (gMSME)", url: "https://simula.industriales.upm.es/en/"}]
   - titulo: "Machine engineering and product development"
     corto: "Machines and product"
     temas:
