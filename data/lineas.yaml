@@ -43,7 +43,7 @@ lineas:
       - "Material rodante ferroviario e interacción vehículo-infraestructura"
       - "Sistemas inteligentes de control, mando y señalización ferroviaria"
       - "Electrificación ferroviaria"
-    grupos: ["INSIA – GI Seguridad e Impacto Medioambiental de Vehículos y Transportes (GIVET)", "CITEF", "GI Modelado y Simulación en Ingeniería Mecánica"]
+    grupos: ["Instituto Universitario de Investigación del Automóvil", "CITEF", "GI Modelado y Simulación en Ingeniería Mecánica"]
   - titulo: "Ingeniería de máquinas y desarrollo de productos"
     corto: "Máquinas y producto"
     temas:

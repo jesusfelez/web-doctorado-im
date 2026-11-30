@@ -43,7 +43,7 @@ lineas:
       - "Railway rolling stock and vehicle-infrastructure interaction"
       - "Intelligent railway control, command and signalling systems"
       - "Railway electrification"
-    grupos: ["INSIA – Research Group on Safety and Environmental Impact of Vehicles and Transport (GIVET)", "CITEF – Railway Technologies Research Centre", "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)"]
+    grupos: ["University Institute for Automobile Research", "CITEF – Railway Technologies Research Centre", "Modelling and Simulation in Mechanical Engineering Research Group (gSyM)"]
   - titulo: "Machine engineering and product development"
     corto: "Machines and product"
     temas:
