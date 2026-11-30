@@ -17,7 +17,7 @@ weight: 70
 <div class="tarjeta">
 <h3>UPM International Doctoral School</h3>
 <p>Admission, enrolment, thesis submission and degree certificates.</p>
-<p><a href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes">FAQ and contact</a></p>
+<p><a href="/en/doctorandos/preguntas-frecuentes/">Programme FAQ</a> · <a href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes">Doctoral School FAQ (in Spanish)</a></p>
 </div>
 <div class="tarjeta">
 <h3>How to get here</h3>

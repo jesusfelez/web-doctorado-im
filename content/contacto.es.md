@@ -17,7 +17,7 @@ weight: 70
 <div class="tarjeta">
 <h3>Escuela Internacional de Doctorado (UPM)</h3>
 <p>Admisión, matrícula, depósito de tesis y títulos.</p>
-<p><a href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes">Preguntas frecuentes y contacto</a></p>
+<p><a href="/doctorandos/preguntas-frecuentes/">Preguntas frecuentes del programa</a> · <a href="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes">Preguntas frecuentes de la EID</a></p>
 </div>
 <div class="tarjeta">
 <h3>Cómo llegar</h3>

@@ -16,7 +16,7 @@ The programme allows **both thesis formats, by monograph and by compendium of sc
 This is the usual format. The thesis is submitted as **a single unified document** presenting the complete research work. It is usually organised into introduction and state of the art, objectives and hypotheses, methodology, results and discussion, conclusions and future work, and references.
 
 {{< general fuente="UPM · Regulations on the preparation and assessment of the doctoral thesis" enlace="https://www.upm.es/gsfs/SFS57181" >}}
-- **Language:** preferably Spanish. It may also be written and defended in English, or in another language with justification. In that case a summary in Spanish and English is added.
+- **Language:** you can write it in Spanish or English.
 - **Format:** submitted as a **PDF**. Any supplementary material goes in a ZIP file.
 - **Summary:** in Spanish and English, **up to 4,000 characters**.
 {{< /general >}}

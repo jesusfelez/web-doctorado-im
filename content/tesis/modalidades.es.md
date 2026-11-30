@@ -16,7 +16,7 @@ El programa contempla **las dos modalidades de redacción de la tesis doctoral, 
 Es la modalidad habitual. La tesis se presenta como **un documento unitario** que expone el trabajo de investigación completo. Suele organizarse en introducción y estado del arte, objetivos e hipótesis, metodología, resultados y discusión, conclusiones y líneas futuras, y bibliografía.
 
 {{< general fuente="UPM · Reglamento de elaboración y evaluación de la tesis doctoral" enlace="https://www.upm.es/gsfs/SFS57181" >}}
-- **Idioma:** preferentemente español. También puede redactarse y defenderse en inglés, o en otro idioma de forma justificada. En ese caso se añade un resumen en español y en inglés.
+- **Idioma:** puedes redactarla en español o en inglés.
 - **Formato:** se entrega en **PDF**. Los materiales complementarios, si los hay, van en un archivo ZIP.
 - **Resumen:** en español y en inglés, de **4.000 caracteres como máximo**.
 {{< /general >}}

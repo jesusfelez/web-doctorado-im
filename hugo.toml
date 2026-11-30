@@ -158,6 +158,12 @@ relativeURLs = true
   weight = 6
 
 [[languages.es.menus.main]]
+  parent = "doctorandos"
+  name = "Preguntas frecuentes"
+  pageRef = "/doctorandos/preguntas-frecuentes"
+  weight = 7
+
+[[languages.es.menus.main]]
   identifier = "tesis"
   name = "Tesis doctoral"
   pageRef = "/tesis"
@@ -336,6 +342,12 @@ relativeURLs = true
   name = "Grants and funding"
   pageRef = "/doctorandos/ayudas"
   weight = 6
+
+[[languages.en.menus.main]]
+  parent = "doctorandos"
+  name = "FAQ"
+  pageRef = "/doctorandos/preguntas-frecuentes"
+  weight = 7
 
 [[languages.en.menus.main]]
   identifier = "tesis"
