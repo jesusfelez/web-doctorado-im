@@ -8,7 +8,7 @@ weight: 70
 <div class="tarjeta">
 <h3>Programme office</h3>
 <p>Department of Mechanical Engineering<br>School of Industrial Engineering (ETSII, UPM)<br>C/ José Gutiérrez Abascal, 2 · 28006 Madrid, Spain</p>
-<p><a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a></p>
+<p><a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a><br><a href="mailto:PD.mecanica@upm.es">PD.mecanica@upm.es</a></p>
 </div>
 <div class="tarjeta">
 <h3>Coordination</h3>

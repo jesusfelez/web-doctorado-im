@@ -89,5 +89,5 @@ actualizado: "November 2026"
 
 <div class="faq">
 <details><summary>Where is each procedure done?</summary><div class="faq-r"><table><thead><tr><th>Procedure</th><th>Platform</th></tr></thead><tbody><tr><td>Access and admission application</td><td>Trámites de estudiantes UPM</td></tr><tr><td>Annual enrolment</td><td>Automatrícula (UXXI-AC)</td></tr><tr><td>Research plan, change of supervisor or title, extensions, leave, mentions, deposit and defence</td><td>THESIS</td></tr></tbody></table></div></details>
-<details><summary>Who do I contact with questions?</summary><div class="faq-r">About the programme: <a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a>. About applications and access: International Doctoral School, <a href="mailto:doctorado.preinscripciones@upm.es">doctorado.preinscripciones@upm.es</a>.</div></details>
+<details><summary>Who do I contact with questions?</summary><div class="faq-r">About the programme: <a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a> or <a href="mailto:PD.mecanica@upm.es">PD.mecanica@upm.es</a>. About applications and access: International Doctoral School, <a href="mailto:doctorado.preinscripciones@upm.es">doctorado.preinscripciones@upm.es</a>.</div></details>
 </div>

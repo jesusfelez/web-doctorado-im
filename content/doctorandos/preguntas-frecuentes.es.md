@@ -89,5 +89,5 @@ actualizado: "noviembre de 2026"
 
 <div class="faq">
 <details><summary>¿Dónde se hace cada trámite?</summary><div class="faq-r"><table><thead><tr><th>Trámite</th><th>Plataforma</th></tr></thead><tbody><tr><td>Solicitud de acceso y admisión</td><td>Trámites de estudiantes UPM</td></tr><tr><td>Matrícula anual</td><td>Automatrícula (UXXI-AC)</td></tr><tr><td>Plan de investigación, cambios de director/a o de título, prórrogas, bajas, menciones, depósito y defensa</td><td>THESIS</td></tr></tbody></table></div></details>
-<details><summary>¿A quién escribo si tengo dudas?</summary><div class="faq-r">Sobre el programa: <a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a>. Sobre preinscripción y acceso: Escuela Internacional de Doctorado, <a href="mailto:doctorado.preinscripciones@upm.es">doctorado.preinscripciones@upm.es</a>.</div></details>
+<details><summary>¿A quién escribo si tengo dudas?</summary><div class="faq-r">Sobre el programa: <a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a> o <a href="mailto:PD.mecanica@upm.es">PD.mecanica@upm.es</a>. Sobre preinscripción y acceso: Escuela Internacional de Doctorado, <a href="mailto:doctorado.preinscripciones@upm.es">doctorado.preinscripciones@upm.es</a>.</div></details>
 </div>

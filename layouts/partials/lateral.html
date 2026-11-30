@@ -19,7 +19,7 @@
   </nav>
   <div class="lat-ayuda">
     <strong>{{ i18n "dudas" }}</strong>
-    <p>{{ i18n "escribe" }}<br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <p>{{ i18n "escribe" }}<br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>{{ with site.Params.email2 }}<br><a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p>
   </div>
 </aside>
 {{ end }}

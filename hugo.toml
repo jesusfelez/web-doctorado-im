@@ -35,6 +35,7 @@ relativeURLs = true
   departamento = "Departamento de Ingeniería Mecánica"
   direccion = "C/ José Gutiérrez Abascal, 2 · 28006 Madrid"
   email = "ingenieriamecanica.industriales@upm.es"
+  email2 = "PD.mecanica@upm.es"
   codigoRUCT = "5600706"
 
 [languages.en]
@@ -49,6 +50,7 @@ relativeURLs = true
   departamento = "Department of Mechanical Engineering"
   direccion = "C/ José Gutiérrez Abascal, 2 · 28006 Madrid"
   email = "ingenieriamecanica.industriales@upm.es"
+  email2 = "PD.mecanica@upm.es"
   codigoRUCT = "5600706"
 
 # ---------------------------------------------------------------------
