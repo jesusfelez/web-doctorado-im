@@ -375,7 +375,7 @@ relativeURLs = true
 
 [[languages.en.menus.main]]
   parent = "tesis"
-  name = "Defended theses"
+  name = "Past PhD theses"
   pageRef = "/tesis/defendidas"
   weight = 6
 

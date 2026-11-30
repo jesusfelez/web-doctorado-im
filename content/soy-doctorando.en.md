@@ -43,7 +43,7 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 <li><span class="r-cuando">At the end</span>
 <h3>Pre-assessment, deposit and defence</h3>
 <p>Two favourable external reports, deposit, committee and defence. All in THESIS.</p>
-<p class="r-enl"><a href="/en/tesis/deposito-defensa/">Deposit and defence</a> · <a href="/en/tesis/defendidas/">Defended theses</a></p></li>
+<p class="r-enl"><a href="/en/tesis/deposito-defensa/">Deposit and defence</a> · <a href="/en/tesis/defendidas/">Past PhD theses</a></p></li>
 </ol>
 
 ## Documents and templates

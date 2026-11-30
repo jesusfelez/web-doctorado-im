@@ -1,7 +1,7 @@
 ---
-title: "Defended theses"
-description: "List of doctoral theses defended in the PhD Programme in Mechanical Engineering."
-resumen: "Theses defended in the programme. You can search by author, title or supervisor."
+title: "Past PhD theses"
+description: "Past PhD theses of the PhD Programme in Mechanical Engineering."
+resumen: "PhD theses completed in the programme. You can search by author, title or supervisor."
 weight: 50
 actualizado: "November 2026"
 ---
