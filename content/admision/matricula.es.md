@@ -36,3 +36,9 @@ Al solicitar la admisión indicas la dedicación. El tiempo parcial requiere la 
 ## Después de matricularte
 
 {{< clave >}}En los **6 meses** siguientes a tu primera matrícula debes firmar el **compromiso de supervisión** con tu director/a y tu tutor/a. Antes de cumplir **un año** tendrás que presentar tu **plan de investigación y de formación personal**. Mira [Plan de investigación y seguimiento](/doctorandos/seguimiento/).{{< /clave >}}
+
+## Si eres de fuera de la UE: autorización de residencia {#autorizacion-residencia}
+
+{{< general fuente="UPM" enlace="https://web.upm.es/hrs4r/vienes-investigar-la-upm" textoenlace="Oficina IRSO" >}}
+Si eres de fuera de la UE, harás el doctorado con una **autorización de residencia para investigación**, no con un visado de estudios. La solicitas una vez **admitido/a y matriculado/a**. La **Oficina de Recepción y Apoyo al Personal Investigador Internacional (IRSO)** de la UPM informa y ayuda con la autorización de residencia y sus renovaciones, los visados y los trámites de tus familiares. Contacto: [atencion.internacional@upm.es](mailto:atencion.internacional@upm.es).
+{{< /general >}}

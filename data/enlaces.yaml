@@ -22,6 +22,10 @@ enlaces:
     titulo: "Preguntas frecuentes y contacto de la Escuela Internacional de Doctorado"
     url: "https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes"
     fuente: "UPM"
+  - grupo: admision
+    titulo: "Oficina IRSO: autorización de residencia y visados para investigadores internacionales"
+    url: "https://web.upm.es/hrs4r/vienes-investigar-la-upm"
+    fuente: "UPM"
   # --- Doctorandos
   - grupo: doctorandos
     titulo: "Planes anuales de investigación"

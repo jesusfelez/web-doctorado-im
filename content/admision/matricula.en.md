@@ -36,3 +36,9 @@ You state your study mode when you apply. Part-time study requires **authorisati
 ## After enrolling
 
 {{< clave >}}Within **6 months** of your first enrolment you must sign the **supervision agreement** with your supervisor and your tutor. Before **one year** has passed you must submit your **research plan and personal training plan**. See [Research plan and monitoring](/en/doctorandos/seguimiento/).{{< /clave >}}
+
+## Non-EU students: residence authorisation {#autorizacion-residencia}
+
+{{< general fuente="UPM" enlace="https://web.upm.es/hrs4r/en/coming-upm-conduct-research" textoenlace="IRSO office" >}}
+If you are from outside the EU, you will do your PhD with a **residence authorisation for research**, not a student visa. You apply for it once you have been **admitted and enrolled**. UPM's **International Researchers Support Office (IRSO)** provides information and help with the residence authorisation and its renewals, visas and procedures for your family members. Contact: [atencion.internacional@upm.es](mailto:atencion.internacional@upm.es).
+{{< /general >}}

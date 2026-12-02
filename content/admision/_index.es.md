@@ -16,7 +16,7 @@ actualizado: "noviembre de 2026"
 2. **Comprueba que cumples los requisitos de acceso.** Normalmente basta con tener grado y máster que sumen 300 ECTS. Mira los [requisitos](/admision/requisitos/).
 3. **Solicita la admisión en la UPM** en los plazos de la EID. Hay un primer periodo cada curso y un segundo si quedan plazas. Consulta el [calendario de la UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion).
 4. **La Comisión Académica valora tu solicitud** con los [criterios de admisión](/admision/criterios/) y te indica si necesitas [complementos formativos](/admision/perfiles/).
-5. **Matricúlate** en el plazo que indique la resolución. La admisión solo es efectiva si formalizas la matrícula. Consulta [preinscripción y matrícula](/admision/matricula/).
+5. **Matricúlate** en el plazo que indique la resolución. La admisión solo es efectiva si formalizas la matrícula. Consulta [preinscripción y matrícula](/admision/matricula/). Si eres de fuera de la UE, después tendrás que obtener la [autorización de residencia para investigación](/admision/matricula/#autorizacion-residencia).
 
 {{< general fuente="RD 99/2011 y UPM" >}}
 El **5 % de las plazas** se reserva a estudiantes con un grado de discapacidad igual o superior al 33 % o con necesidades educativas especiales permanentes.

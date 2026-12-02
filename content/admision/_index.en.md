@@ -16,7 +16,7 @@ actualizado: "November 2026"
 2. **Check that you meet the entry requirements.** Usually a bachelor's and a master's degree adding up to 300 ECTS are enough. See the [requirements](/en/admision/requisitos/).
 3. **Apply for admission at UPM** within the EID deadlines. There is a first application period each year and a second one if places remain. See the [UPM calendar](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion).
 4. **The Academic Committee assesses your application** using the [admission criteria](/en/admision/criterios/) and tells you whether you need [bridging courses](/en/admision/perfiles/).
-5. **Enrol** within the period stated in the admission decision. Admission is only effective once you enrol. See [application and enrolment](/en/admision/matricula/).
+5. **Enrol** within the period stated in the admission decision. Admission is only effective once you enrol. See [application and enrolment](/en/admision/matricula/). If you are from outside the EU, you will then need a [residence authorisation for research](/en/admision/matricula/#autorizacion-residencia).
 
 {{< general fuente="RD 99/2011 and UPM" >}}
 **5 % of places** are reserved for students with a recognised disability of 33 % or more or with permanent special educational needs.

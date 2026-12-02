@@ -21,6 +21,10 @@ enlaces:
     titulo: "International Doctoral School FAQ and contact"
     url: "https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes"
     fuente: "UPM"
+  - grupo: admision
+    titulo: "IRSO office: residence authorisation and visas for international researchers"
+    url: "https://web.upm.es/hrs4r/en/coming-upm-conduct-research"
+    fuente: "UPM"
   # --- Doctorandos
   - grupo: doctorandos
     titulo: "Annual research plans"
