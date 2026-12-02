@@ -46,11 +46,11 @@ actualizado: "November 2026"
 
 <div class="faq">
 <details><summary>What do I have to submit in my first year?</summary><div class="faq-r">The initial research plan, including your personal training plan, before one year from your first enrolment. It is submitted in THESIS, endorsed by your supervisor and tutor. A template is available in <a href="/en/doctorandos/seguimiento/">Research plan and monitoring</a>.</div></details>
-<details><summary>And every year?</summary><div class="faq-r">The annual research plan and the activity log, usually in June and July. The Academic Committee assesses them. See <a href="/en/doctorandos/seguimiento/">Research plan and monitoring</a>.</div></details>
+<details><summary>And every year?</summary><div class="faq-r">The annual research plan, in THESIS, usually in June and July. It includes the training activities and stays you have recorded in the Portal Científico. The Academic Committee assesses it. See <a href="/en/doctorandos/seguimiento/">Research plan and monitoring</a>.</div></details>
 <details><summary>What happens if my annual assessment is negative?</summary><div class="faq-r">You are assessed again within six months. A second negative assessment means final withdrawal from the programme, as does not submitting the annual plan.</div></details>
 <details><summary>Which training activities are compulsory?</summary><div class="faq-r">Three, of 1 ECTS each: scientific information and documentation; R&D&I management; and dissemination of results and open science. The stay abroad (at least 480 hours) and specific training in your research line (up to 6 ECTS) are optional. See <a href="/en/doctorandos/formacion/">Training activities</a>.</div></details>
 <details><summary>Which courses count?</summary><div class="faq-r"><a href="/en/doctorandos/formacion/">Training activities</a> lists free recommended courses for each activity, including UPM MOOCs, CSIC courses and publishers' seminars.</div></details>
-<details><summary>How do I certify my activities?</summary><div class="faq-r">Record them in the activity log (Excel) and keep the certificates. Submit them with each annual plan, signed by your supervisor.</div></details>
+<details><summary>How do I certify my activities?</summary><div class="faq-r">Record them with their certificates in the <a href="https://portalcientifico.upm.es/">Portal Científico</a>, under Académica → Formación; stays go under Académica → Estancias. Both are reflected in the annual plan you submit in THESIS.</div></details>
 </div>
 
 ## Duration, extensions and leave

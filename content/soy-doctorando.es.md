@@ -27,17 +27,17 @@ resumen: "Todo lo que necesitas en una página, **en el orden en que lo vas a ne
 
 <li><span class="r-cuando">Desde el primer día</span>
 <h3>Haz las actividades formativas y anótalas</h3>
-<p>Tres obligatorias de 1 ECTS y dos optativas. Tienes cursos recomendados gratuitos. Lleva el <a href="/documentos/Registro_actividades_doctorando_IM.xlsx">registro de actividades en Excel</a>: suma las horas y te dice qué te falta.</p>
+<p>Tres obligatorias de 1 ECTS y dos optativas. Tienes cursos recomendados gratuitos. Regístralas en el <a href="https://portalcientifico.upm.es/">Portal Científico</a> (Académica → Formación).</p>
 <p class="r-enl"><a href="/doctorandos/formacion/">Actividades formativas</a></p></li>
 
 <li><span class="r-cuando">Cada curso</span>
 <h3>Plan anual y evaluación</h3>
-<p>Entrega el plan anual y el registro de actividades en plazo (normalmente junio y julio). No presentarlo supone la baja. Dos evaluaciones negativas seguidas también.</p>
+<p>Entrega el plan anual en THESIS en plazo (normalmente junio y julio), con tus actividades y estancias registradas en el Portal Científico. No presentarlo supone la baja. Dos evaluaciones negativas seguidas también.</p>
 <p class="r-enl"><a href="/doctorandos/seguimiento/">Seguimiento y evaluación anual</a> · <a href="/doctorandos/permanencia/">Permanencia y prórrogas</a></p></li>
 
 <li><span class="r-cuando">Durante la tesis</span>
 <h3>Estancia internacional y publicaciones</h3>
-<p>Una estancia de 3 meses en el extranjero te permite optar a la mención internacional. Para defender necesitas al menos 1 punto en publicaciones JCR.</p>
+<p>Una estancia de 3 meses en el extranjero te permite optar a la mención internacional. Solicita la autorización en THESIS antes de irte y sube allí el informe final al volver. Para defender necesitas al menos 1 punto en publicaciones JCR.</p>
 <p class="r-enl"><a href="/doctorandos/movilidad/">Movilidad</a> · <a href="/tesis/mencion-internacional/">Mención internacional</a> · <a href="/tesis/requisitos/">Requisitos de calidad</a></p></li>
 
 <li><span class="r-cuando">Al final</span>
@@ -50,7 +50,6 @@ resumen: "Todo lo que necesitas en una página, **en el orden en que lo vas a ne
 
 <div class="rejilla r2 descargas">
 <a class="tarjeta tarjeta-acceso" href="/documentos/Plan_investigacion_inicial_IM.docx"><h3>Plan de investigación inicial</h3><p>Word · bilingüe · antes del primer año</p></a>
-<a class="tarjeta tarjeta-acceso" href="/documentos/Registro_actividades_doctorando_IM.xlsx"><h3>Registro de actividades</h3><p>Excel · se entrega con cada plan anual</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_misma_persona_IM.docx"><h3>Carta de compromiso · misma persona</h3><p>Word · bilingüe · director/a y tutor/a coinciden</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_distintos_IM.docx"><h3>Carta de compromiso · personas distintas</h3><p>Word · bilingüe · firman director/a y tutor/a</p></a>
 </div>

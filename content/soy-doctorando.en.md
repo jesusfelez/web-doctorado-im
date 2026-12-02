@@ -27,17 +27,17 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 
 <li><span class="r-cuando">From day one</span>
 <h3>Do the training activities and log them</h3>
-<p>Three compulsory activities of 1 ECTS and two optional ones, with free recommended courses. Keep the <a href="/documentos/Activity_log_PhD_IM_EN.xlsx">Excel activity log</a>: it adds up your hours and shows what is pending.</p>
+<p>Three compulsory activities of 1 ECTS and two optional ones, with free recommended courses. Record them in the <a href="https://portalcientifico.upm.es/">Portal Científico</a> (Académica → Formación).</p>
 <p class="r-enl"><a href="/en/doctorandos/formacion/">Training activities</a></p></li>
 
 <li><span class="r-cuando">Every year</span>
 <h3>Annual plan and assessment</h3>
-<p>Submit the annual plan and activity log on time (usually June–July). Failing to submit means withdrawal from the programme, as do two consecutive negative assessments.</p>
+<p>Submit the annual plan in THESIS on time (usually June–July), with your activities and stays recorded in the Portal Científico. Failing to submit means withdrawal from the programme, as do two consecutive negative assessments.</p>
 <p class="r-enl"><a href="/en/doctorandos/seguimiento/">Monitoring and annual assessment</a> · <a href="/en/doctorandos/permanencia/">Duration and extensions</a></p></li>
 
 <li><span class="r-cuando">During the thesis</span>
 <h3>International stay and publications</h3>
-<p>A 3-month stay abroad makes you eligible for the international mention. To defend you need at least 1 point in JCR publications.</p>
+<p>A 3-month stay abroad makes you eligible for the international mention. Request authorisation in THESIS before you go and upload the final report there when you return. To defend you need at least 1 point in JCR publications.</p>
 <p class="r-enl"><a href="/en/doctorandos/movilidad/">Mobility</a> · <a href="/en/tesis/mencion-internacional/">International mention</a> · <a href="/en/tesis/requisitos/">Quality requirements</a></p></li>
 
 <li><span class="r-cuando">At the end</span>
@@ -50,7 +50,6 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 
 <div class="rejilla r2 descargas">
 <a class="tarjeta tarjeta-acceso" href="/documentos/Plan_investigacion_inicial_IM.docx"><h3>Initial research plan</h3><p>Word · bilingual · before the end of year one</p></a>
-<a class="tarjeta tarjeta-acceso" href="/documentos/Activity_log_PhD_IM_EN.xlsx"><h3>Activity log</h3><p>Excel · submitted with each annual plan</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_misma_persona_IM.docx"><h3>Commitment letter · same person</h3><p>Word · bilingual · supervisor is also tutor</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_distintos_IM.docx"><h3>Commitment letter · different people</h3><p>Word · bilingual · signed by supervisor and tutor</p></a>
 </div>

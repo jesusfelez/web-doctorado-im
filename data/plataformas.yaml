@@ -9,3 +9,6 @@ tramites:
 uxxi:
   nombre: "Automatrícula (UXXI-AC)"
   url: "https://www.upm.es/UPM/ServiciosTecnologicos/Automatricula"
+portal:
+  nombre: "Portal Científico UPM"
+  url: "https://portalcientifico.upm.es/"

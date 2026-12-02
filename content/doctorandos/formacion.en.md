@@ -47,13 +47,13 @@ FAIR principles, open-access publishing and repositories (Zenodo, GitHub, GrabCA
 - Courses from the **International Doctoral School**, UPM schools, departments and libraries are valid, as are **online courses from reputable institutions** with a certificate of achievement or hours.
 - Provide the **certificate** and a **short report** on the content and how it relates to your thesis. For activity 3, add the evidence: repository deposits, data management plan, etc.
 - Under each activity you will find **recommended courses and seminars**, free and online. They are only suggestions: you may propose equivalent ones. UPM MOOCs give a free diploma; on Coursera and edX the certificate is usually paid.
-- Log them in the **[Excel activity log](/documentos/Activity_log_PhD_IM_EN.xlsx)** and include them in your **annual research plan**. Your supervisor endorses them and the Academic Committee assesses them.
+- Record them in the **[Portal Científico](https://portalcientifico.upm.es/)** (**Académica → Formación**) and reflect them in your **annual research plan in THESIS**. Your supervisor endorses them and the Academic Committee assesses them.
 {{< /programa >}}
 
 ## Optional activities
 
 ### 4. Stay at an institution abroad
-At least **480 hours (about 3 months)**, preferably from the **2nd year** onwards and for three consecutive months, although it can be split. Certify it with a certificate from the host institution and a report on the stay. More information in [Mobility](/en/doctorandos/movilidad/).
+At least **480 hours (about 3 months)**, preferably from the **2nd year** onwards and for three consecutive months, although it can be split. Before the stay, request **authorisation in THESIS**; afterwards, upload the **final report** to **THESIS** with the host institution's certificate. Record it in the Portal Científico (**Académica → Estancias**) and reflect it in your annual plan. More information in [Mobility](/en/doctorandos/movilidad/).
 
 ### 5. Specific training in your research line
 Specialised seminars or courses proposed by your supervisor and approved by the **Academic Committee**: up to 1 ECTS per seminar and a maximum of 6 ECTS.

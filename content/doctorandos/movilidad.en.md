@@ -7,14 +7,16 @@ leyenda: true
 actualizado: "November 2026"
 ---
 
-{{< plataforma p="thesis" >}}Stay for the international mention: pre-stay and post-stay requests{{< /plataforma >}}
+{{< plataforma p="thesis" >}}Authorisation request (before the stay) and final report (afterwards). For the international mention: pre-stay and post-stay requests{{< /plataforma >}}
+
+{{< plataforma p="portal" >}}Record the stay under Académica → Estancias{{< /plataforma >}}
 
 {{< programa titulo="Stays in the programme" >}}
 - **Duration:** at least 480 h (≈ 3 months). Ideally in a single period, although it can be split.
 - **When:** preferably from the **second year** onwards, once the thesis objectives are defined.
 - **Where:** universities, research centres or technology institutes abroad related to your thesis.
-- **Before:** the stay must be **endorsed by your supervisor** and **authorised by the Academic Committee**.
-- **After:** provide a certificate from the institution with the dates and a report on the stay, and include it in your annual plan.
+- **Before:** remember to **request authorisation in THESIS**. The stay must be **endorsed by your supervisor** and **authorised by the Academic Committee**.
+- **After:** upload the **final report on the stay** to **THESIS** with the institution's certificate (showing the dates). Record it in the **Portal Científico** (**Académica → Estancias**) and reflect it in your annual plan in THESIS.
 {{< /programa >}}
 
 {{< general fuente="RD 99/2011, art. 15 (amended by RD 576/2023)" enlace="https://www.boe.es/buscar/act.php?id=BOE-A-2011-2541" >}}

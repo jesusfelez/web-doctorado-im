@@ -40,8 +40,10 @@ Use the **[initial research plan template](/documentos/Plan_investigacion_inicia
 From the start of your thesis you will log all your training activities and anything relevant to the thesis. Your supervisor and tutor review it regularly. The examination committee assesses it qualitatively, not with a mark.
 {{< /general >}}
 
-{{< programa titulo="Activity log in Excel" >}}
-Keep your activities in the **[activity log](/documentos/Activity_log_PhD_IM_EN.xlsx)**. It adds up the hours and ECTS of each activity and shows which are still pending. Submit it with each annual plan, signed by your supervisor and with the certificates.
+{{< plataforma p="portal" >}}Académica → Formación (training activities) and Académica → Estancias (research stays){{< /plataforma >}}
+
+{{< programa titulo="Recording in the Portal Científico" >}}
+Record your **training activities** in the **UPM Portal Científico**, under **Académica → Formación**, and your **research stays** under **Académica → Estancias**, with their certificates. Both must be reflected in the **annual research plan** you submit in **THESIS**, where your supervisor and tutor review them and the Academic Committee assesses them.
 {{< /programa >}}
 
 ## 4. Annual assessment

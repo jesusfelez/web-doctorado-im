@@ -27,7 +27,7 @@ resumen: "Lo que el programa espera de ti como **director/a o tutor/a**, en el o
 
 <li><span class="r-cuando">Cada curso</span>
 <h3>Informa del plan anual y revisa las actividades</h3>
-<p>Emite tu informe sobre el plan anual (normalmente en junio y julio) y firma el <a href="/documentos/Registro_actividades_doctorando_IM.xlsx">registro de actividades</a>. Comprueba que las tres actividades obligatorias se completan a tiempo.</p>
+<p>Emite tu informe sobre el plan anual (normalmente en junio y julio) y revisa en él las actividades formativas y estancias que el doctorando ha registrado en el Portal Científico. Comprueba que las tres actividades obligatorias se completan a tiempo.</p>
 <p class="r-enl"><a href="/doctorandos/seguimiento/">Evaluación anual</a> · <a href="/doctorandos/formacion/">Actividades formativas y cursos recomendados</a> · <a href="/doctorandos/permanencia/">Plazos y prórrogas</a></p></li>
 
 <li><span class="r-cuando">Durante la tesis</span>
@@ -47,7 +47,6 @@ resumen: "Lo que el programa espera de ti como **director/a o tutor/a**, en el o
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_misma_persona_IM.docx"><h3>Carta de compromiso · misma persona</h3><p>Word · bilingüe · director/a y tutor/a coinciden</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_director_tutor_distintos_IM.docx"><h3>Carta de compromiso · personas distintas</h3><p>Word · bilingüe · firman director/a y tutor/a</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Plan_investigacion_inicial_IM.docx"><h3>Plan de investigación inicial</h3><p>Word · bilingüe · lo avalan director/a y tutor/a</p></a>
-<a class="tarjeta tarjeta-acceso" href="/documentos/Registro_actividades_doctorando_IM.xlsx"><h3>Registro de actividades</h3><p>Excel · lo firma el director/a cada curso</p></a>
 </div>
 
 ## Calidad del programa

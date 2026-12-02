@@ -47,13 +47,13 @@ Principios FAIR, publicación en abierto y repositorios (Zenodo, GitHub, GrabCAD
 - Sirven los cursos de la **Escuela Internacional de Doctorado**, de centros, departamentos y bibliotecas de la UPM, y los **cursos online de instituciones de prestigio** con certificado de aprovechamiento o dedicación.
 - Aporta el **certificado** y una **breve memoria** sobre el contenido y su relación con tu tesis. En la actividad 3, añade las evidencias: depósito en repositorios, plan de gestión de datos, etc.
 - Debajo de cada actividad tienes **cursos y seminarios recomendados**, gratuitos y en línea. Son orientativos: puedes proponer otros equivalentes. Los MOOC de la UPM dan un diploma gratuito; en Coursera y edX el certificado suele ser de pago.
-- Anótalas en el **[registro de actividades en Excel](/documentos/Registro_actividades_doctorando_IM.xlsx)** e inclúyelas en tu **plan de investigación anual**. Tu director/a las avala y la Comisión Académica las evalúa.
+- Regístralas en el **[Portal Científico](https://portalcientifico.upm.es/)** (**Académica → Formación**) y refléjalas en tu **plan de investigación anual en THESIS**. Tu director/a las avala y la Comisión Académica las evalúa.
 {{< /programa >}}
 
 ## Actividades optativas
 
 ### 4. Estancia en un centro extranjero
-Al menos **480 horas (unos 3 meses)**, preferiblemente a partir del **2.º curso** y en tres meses seguidos, aunque puede dividirse. Acredítala con el certificado del centro receptor y una memoria de la estancia. Más información en [Movilidad](/doctorandos/movilidad/).
+Al menos **480 horas (unos 3 meses)**, preferiblemente a partir del **2.º curso** y en tres meses seguidos, aunque puede dividirse. Antes de la estancia, solicita la **autorización en THESIS**; al terminar, sube a **THESIS** el **informe final** con el certificado del centro receptor. Regístrala en el Portal Científico (**Académica → Estancias**) y refléjala en el plan anual. Más información en [Movilidad](/doctorandos/movilidad/).
 
 ### 5. Formación específica de la línea
 Seminarios o cursos especializados que propone tu director/a y aprueba la **Comisión Académica**: hasta 1 ECTS por seminario y un máximo de 6 ECTS.

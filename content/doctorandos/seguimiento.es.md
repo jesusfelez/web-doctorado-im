@@ -40,8 +40,10 @@ Usa la **[plantilla de plan de investigación inicial](/documentos/Plan_investig
 Desde el inicio de la tesis anotarás todas tus actividades formativas y de interés para la tesis. Lo revisan periódicamente tu director/a y tu tutor/a. El tribunal lo valora de forma cualitativa, no con nota.
 {{< /general >}}
 
-{{< programa titulo="Registro de actividades en Excel" >}}
-Lleva tus actividades en el **[registro de actividades](/documentos/Registro_actividades_doctorando_IM.xlsx)**. Calcula solo las horas y los ECTS de cada actividad y te dice cuáles tienes pendientes. Entrégalo con cada plan anual, firmado por tu director/a y con los certificados.
+{{< plataforma p="portal" >}}Académica → Formación (actividades formativas) y Académica → Estancias (estancias de investigación){{< /plataforma >}}
+
+{{< programa titulo="Registro en el Portal Científico" >}}
+Registra tus **actividades formativas** en el **Portal Científico de la UPM**, en **Académica → Formación**, y tus **estancias de investigación** en **Académica → Estancias**, con sus certificados. Reflejarás ambas en el **plan de investigación anual** que presentas en **THESIS**, donde las revisan tu director/a y tu tutor/a y las evalúa la Comisión Académica.
 {{< /programa >}}
 
 ## 4. Evaluación anual

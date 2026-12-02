@@ -46,11 +46,11 @@ actualizado: "noviembre de 2026"
 
 <div class="faq">
 <details><summary>¿Qué tengo que presentar el primer año?</summary><div class="faq-r">El plan de investigación inicial, con tu plan de formación personal, antes de que se cumpla un año de tu primera matrícula. Se presenta en THESIS con el aval de tu director/a y tutor/a. Hay una plantilla descargable en <a href="/doctorandos/seguimiento/">Plan de investigación y seguimiento</a>.</div></details>
-<details><summary>¿Y cada año?</summary><div class="faq-r">El plan anual de investigación y el registro de actividades, normalmente en junio y julio. La Comisión Académica los evalúa. Más información en <a href="/doctorandos/seguimiento/">Plan de investigación y seguimiento</a>.</div></details>
+<details><summary>¿Y cada año?</summary><div class="faq-r">El plan de investigación anual, en THESIS, normalmente en junio y julio. Recoge las actividades formativas y estancias que has registrado en el Portal Científico. La Comisión Académica lo evalúa. Más información en <a href="/doctorandos/seguimiento/">Plan de investigación y seguimiento</a>.</div></details>
 <details><summary>¿Qué pasa si mi evaluación anual es negativa?</summary><div class="faq-r">Se te vuelve a evaluar en un plazo máximo de 6 meses. Una segunda evaluación negativa supone la baja definitiva en el programa, igual que no presentar el plan anual.</div></details>
 <details><summary>¿Qué actividades formativas son obligatorias?</summary><div class="faq-r">Tres, de 1 ECTS cada una: información y documentación científica; gestión de la I+D+i; y difusión de resultados y ciencia abierta. Son optativas la estancia en el extranjero (al menos 480 horas) y la formación específica de tu línea (hasta 6 ECTS). Más información en <a href="/doctorandos/formacion/">Actividades formativas</a>.</div></details>
 <details><summary>¿Qué cursos me sirven?</summary><div class="faq-r">En <a href="/doctorandos/formacion/">Actividades formativas</a> hay cursos recomendados y gratuitos para cada actividad: MOOC de la UPM, cursos del CSIC y seminarios de editoriales, entre otros.</div></details>
-<details><summary>¿Cómo acredito las actividades?</summary><div class="faq-r">Anótalas en el registro de actividades (Excel) y guárdalas con sus certificados. Se entregan con cada plan anual, firmados por tu director/a.</div></details>
+<details><summary>¿Cómo acredito las actividades?</summary><div class="faq-r">Regístralas con sus certificados en el <a href="https://portalcientifico.upm.es/">Portal Científico</a>, en Académica → Formación; las estancias, en Académica → Estancias. Ambas se reflejan en el plan anual que presentas en THESIS.</div></details>
 </div>
 
 ## Duración, prórrogas y bajas
