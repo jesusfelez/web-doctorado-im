@@ -1,7 +1,7 @@
 ---
 title: "Depósito y defensa"
 description: "Pasos para depositar y defender la tesis: documentación, exposición pública, tribunal y calificación."
-resumen: "Tras la evaluación previa favorable: **pagas la tasa**, **registras la tesis en TESEO** y presentas la versión final con la **respuesta a los evaluadores** y la **propuesta de tribunal**. Desde que se nombra el tribunal tienes **3 meses** para defender."
+resumen: "Tras la evaluación previa favorable: **pagas la tasa** y presentas la versión final con la **respuesta a los evaluadores** y la **propuesta de tribunal**. Desde que se nombra el tribunal tienes **3 meses** para defender. Tras la defensa, **das de alta la tesis en TESEO**."
 weight: 30
 leyenda: true
 actualizado: "noviembre de 2026"
@@ -13,8 +13,7 @@ actualizado: "noviembre de 2026"
 
 {{< general fuente="UPM" enlace="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis" textoenlace="Trámites e impresos de tesis (UPM)" >}}
 1. **Paga los derechos de examen** de la tesis.
-2. **Inicia el registro** de la tesis en [TESEO](https://aplicaciones.ciencia.gob.es/teseo/).
-3. Pide el depósito **antes de agotar el plazo máximo** de permanencia, con el visto bueno de tu director/a.
+2. Pide el depósito **antes de agotar el plazo máximo** de permanencia, con el visto bueno de tu director/a.
 {{< /general >}}
 
 ## Documentación para el depósito
@@ -43,6 +42,7 @@ actualizado: "noviembre de 2026"
 - **Sesión pública:** expones y defiendes la tesis, y los doctores presentes pueden hacer preguntas.
 - **Modalidad presencial** en la UPM, con la posible conexión telemática de un miembro del tribunal que no sea presidente ni secretario. También puede hacerse **por videoconferencia** si lo autoriza la Comisión Académica y todo el tribunal está conforme.
 - **Calificación:** no apto, aprobado, notable o sobresaliente. Puede añadirse la mención **cum laude** si el sobresaliente va acompañado de voto secreto favorable por **unanimidad**, escrutado en otra sesión.
+- **Alta en TESEO:** una vez defendida la tesis, rellena el [formulario de alta en TESEO](/documentos/Formulario_alta_TESEO.docx) (Word) con los datos de la tesis, de los directores y del tribunal, la fecha de lectura, la calificación y el resumen (mínimo 1.000 palabras).
 - La tesis aprobada se publica en abierto en el [Archivo Digital UPM](https://oa.upm.es/). Las tesis confidenciales se publican cuando termina el periodo de confidencialidad.
 - **Premio Extraordinario de Doctorado:** se puede proponer uno por cada diez tesis defendidas o fracción.
 {{< /general >}}

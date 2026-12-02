@@ -1,7 +1,7 @@
 ---
 title: "Submission and defence"
 description: "Steps to submit and defend the thesis: documents, public display, examination committee and grading."
-resumen: "After a favourable pre-assessment: **pay the fee**, **register the thesis in TESEO** and submit the final version with your **reply to the reviewers** and the **proposed examination committee**. Once the committee is appointed you have **3 months** to defend."
+resumen: "After a favourable pre-assessment: **pay the fee** and submit the final version with your **reply to the reviewers** and the **proposed examination committee**. Once the committee is appointed you have **3 months** to defend. After the defence, you **register the thesis in TESEO**."
 weight: 30
 leyenda: true
 actualizado: "November 2026"
@@ -13,8 +13,7 @@ actualizado: "November 2026"
 
 {{< general fuente="UPM" enlace="https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis" textoenlace="Thesis procedures and forms (UPM)" >}}
 1. **Pay the thesis examination fee.**
-2. **Start registering** the thesis in [TESEO](https://aplicaciones.ciencia.gob.es/teseo/).
-3. Request submission **before the maximum period expires**, with your supervisor's approval.
+2. Request submission **before the maximum period expires**, with your supervisor's approval.
 {{< /general >}}
 
 ## Documents for submission
@@ -43,6 +42,7 @@ actualizado: "November 2026"
 - **Public session:** you present and defend the thesis, and the doctors present may ask questions.
 - **In person** at UPM, with the possible remote connection of one committee member who is neither chair nor secretary. It can also be held **by videoconference** if the Academic Committee authorises it and the whole committee agrees.
 - **Grades:** fail (no apto), pass (aprobado), good (notable) or outstanding (sobresaliente). The **cum laude** distinction may be added to an outstanding grade if the committee votes for it **unanimously** by secret ballot, counted in a separate session.
+- **TESEO registration:** once you have defended, fill in the [TESEO registration form](/documentos/Formulario_alta_TESEO.docx) (Word, in Spanish) with the details of the thesis, supervisors and examination committee, the defence date, the grade and the summary (at least 1,000 words).
 - Approved theses are published in open access in the [UPM Digital Archive](https://oa.upm.es/). Confidential theses are published when the confidentiality period ends.
 - **Extraordinary Doctorate Award:** one may be proposed for every ten theses defended or fraction thereof.
 {{< /general >}}

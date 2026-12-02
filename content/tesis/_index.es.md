@@ -11,10 +11,11 @@ actualizado: "noviembre de 2026"
 
 1. **Evaluación previa** (desde 12 meses tras la matrícula): la Comisión Académica comprueba los [requisitos de calidad](/tesis/requisitos/) y propones a dos expertos externos.
 2. **Informes externos:** dos doctores externos a la UPM informan la tesis. Incorporas sus observaciones y respondes por escrito.
-3. **Depósito:** pagas la tasa de examen, registras la tesis en TESEO y presentas la versión definitiva con la propuesta de tribunal.
+3. **Depósito:** pagas la tasa de examen y presentas la versión definitiva con la propuesta de tribunal.
 4. **Exposición pública** de 15 días en la Escuela Internacional de Doctorado.
 5. **Nombramiento del tribunal** por el Comité de Área Doctoral. Tienes un máximo de **3 meses** para defender.
 6. **Defensa pública** y calificación.
+7. **Alta en TESEO:** rellenas el [formulario de alta](/documentos/Formulario_alta_TESEO.docx) con los datos de la tesis y del tribunal.
 
 Detalles en [Requisitos de calidad](/tesis/requisitos/) y [Depósito y defensa](/tesis/deposito-defensa/).
 
