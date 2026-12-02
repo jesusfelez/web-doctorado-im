@@ -53,7 +53,7 @@ lineas:
       - "Design and manufacturing with plastics"
       - "Biomechanics and maintenance"
       - "Mechanical energy storage and history of machines"
-    grupos: [{nombre: "Machine Engineering Research Group (GI-IM)"}, {nombre: "Biomechanical Analysis Research Group"}]
+    grupos: [{nombre: "Machine Engineering Research Group (GI-IM)", url: "https://portalcientifico.upm.es/en/ipublic/entity/16138"}, {nombre: "Biomechanical Analysis Research Group", url: "https://portalcientifico.upm.es/en/ipublic/entity/16256"}]
   - titulo: "Laser engineering and applications"
     corto: "Laser"
     temas:

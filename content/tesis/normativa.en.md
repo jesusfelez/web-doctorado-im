@@ -16,9 +16,10 @@ actualizado: "November 2026"
 
 - [UPM doctoral regulations (full page)](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/normativa)
 - [Internal rules of the International Doctoral School](https://www.upm.es/gsfs/SFS10333)
-- [Regulations on preparing and assessing the doctoral thesis](https://www.upm.es/gsfs/SFS57181)
+- [Regulations on preparing and assessing the doctoral thesis](https://www.upm.es/gsfs/SFS57181) and its [amendment of arts. 1 and 2 (Governing Council, 30/03/2017)](https://www.upm.es/gsfs/SFS57182)
 - [UPM Doctorate Model](https://www.upm.es/gsfs/SFS57183)
 - [Regulations on continuation in doctoral studies](https://www.upm.es/gsfs/SFS12774)
+- [Procedure for requesting a change of doctoral programme](https://www.upm.es/gsfs/SFS12780) (in Spanish)
 - [Quality criteria for doctoral theses](https://www.upm.es/gsfs/SFS57179) and its [amendment (Governing Council, 26/01/2023)](https://www.upm.es/gsfs/SFS57180)
 - [Thesis by compendium of publications](https://www.upm.es/gsfs/SFS57196)
 - [Co-supervision request procedure](https://www.upm.es/gsfs/SFS57190)

@@ -51,6 +51,10 @@ enlaces:
     url: "https://www.upm.es/gsfs/SFS12778"
     fuente: "UPM"
   - grupo: doctorandos
+    titulo: "Procedure for requesting a change of doctoral programme"
+    url: "https://www.upm.es/gsfs/SFS12780"
+    fuente: "UPM"
+  - grupo: doctorandos
     titulo: "Research calls and predoctoral contracts (UPM)"
     url: "https://www.upm.es/investigacion/convocatorias"
     fuente: "UPM"
@@ -62,6 +66,10 @@ enlaces:
   - grupo: tesis
     titulo: "Regulations on preparing and assessing the doctoral thesis"
     url: "https://www.upm.es/gsfs/SFS57181"
+    fuente: "UPM"
+  - grupo: tesis
+    titulo: "Amendment of the thesis regulations, arts. 1 and 2 (Governing Council 30/03/2017)"
+    url: "https://www.upm.es/gsfs/SFS57182"
     fuente: "UPM"
   - grupo: tesis
     titulo: "Quality criteria for doctoral theses"

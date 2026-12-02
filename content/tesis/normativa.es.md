@@ -16,9 +16,10 @@ actualizado: "noviembre de 2026"
 
 - [Normativa de doctorado de la UPM (página completa)](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/normativa)
 - [Reglamento de régimen interno de la Escuela Internacional de Doctorado](https://www.upm.es/gsfs/SFS10333)
-- [Reglamento de elaboración y evaluación de la tesis doctoral](https://www.upm.es/gsfs/SFS57181)
+- [Reglamento de elaboración y evaluación de la tesis doctoral](https://www.upm.es/gsfs/SFS57181) y su [modificación de los arts. 1 y 2 (Consejo de Gobierno, 30/03/2017)](https://www.upm.es/gsfs/SFS57182)
 - [Modelo de Doctorado de la UPM](https://www.upm.es/gsfs/SFS57183)
 - [Normativa de permanencia en estudios de doctorado](https://www.upm.es/gsfs/SFS12774)
+- [Procedimiento de solicitud de cambio de programa de doctorado](https://www.upm.es/gsfs/SFS12780)
 - [Criterios de calidad de las tesis doctorales](https://www.upm.es/gsfs/SFS57179) y su [modificación (Consejo de Gobierno, 26/01/2023)](https://www.upm.es/gsfs/SFS57180)
 - [Tesis por compendio de publicaciones](https://www.upm.es/gsfs/SFS57196)
 - [Procedimiento de solicitud de codirección de tesis doctoral](https://www.upm.es/gsfs/SFS57190)

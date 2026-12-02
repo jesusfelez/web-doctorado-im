@@ -53,7 +53,7 @@ lineas:
       - "Diseño y fabricación con plásticos"
       - "Biomecánica y mantenimiento"
       - "Almacenamiento de energía mecánica e historia de las máquinas"
-    grupos: [{nombre: "GI Ingeniería de Máquinas (GI-IM)"}, {nombre: "GI Análisis Biomecánico"}]
+    grupos: [{nombre: "GI Ingeniería de Máquinas (GI-IM)", url: "https://portalcientifico.upm.es/es/ipublic/entity/16138"}, {nombre: "GI Análisis Biomecánico", url: "https://portalcientifico.upm.es/es/ipublic/entity/16256"}]
   - titulo: "Ingeniería y aplicaciones del láser"
     corto: "Láser"
     temas:

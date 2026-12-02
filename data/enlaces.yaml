@@ -52,6 +52,10 @@ enlaces:
     url: "https://www.upm.es/gsfs/SFS12778"
     fuente: "UPM"
   - grupo: doctorandos
+    titulo: "Procedimiento de solicitud de cambio de programa de doctorado"
+    url: "https://www.upm.es/gsfs/SFS12780"
+    fuente: "UPM"
+  - grupo: doctorandos
     titulo: "Convocatorias de investigación y contratos predoctorales (UPM)"
     url: "https://www.upm.es/investigacion/convocatorias"
     fuente: "UPM"
@@ -63,6 +67,10 @@ enlaces:
   - grupo: tesis
     titulo: "Reglamento de elaboración y evaluación de la tesis doctoral"
     url: "https://www.upm.es/gsfs/SFS57181"
+    fuente: "UPM"
+  - grupo: tesis
+    titulo: "Modificación del reglamento de tesis, arts. 1 y 2 (Consejo de Gobierno 30/03/2017)"
+    url: "https://www.upm.es/gsfs/SFS57182"
     fuente: "UPM"
   - grupo: tesis
     titulo: "Criterios de calidad de las tesis doctorales"
