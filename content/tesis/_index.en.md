@@ -15,7 +15,7 @@ actualizado: "November 2026"
 4. **Public display** for 15 days at the International Doctoral School.
 5. **Appointment of the examination committee** by the Doctoral Area Committee. You have a maximum of **3 months** to defend.
 6. **Public defence** and grading.
-7. **TESEO registration:** you fill in the [registration form](/documentos/Formulario_alta_TESEO.docx) with the details of the thesis and the committee.
+7. **TESEO registration:** you fill in the [registration form](/documentos/Formulario_alta_TESEO.docx) with the details of the thesis and the committee and send it to the programme manager ([ingenieriamecanica.industriales@upm.es](mailto:ingenieriamecanica.industriales@upm.es)).
 
 Details in [Quality requirements](/en/tesis/requisitos/) and [Submission and defence](/en/tesis/deposito-defensa/).
 

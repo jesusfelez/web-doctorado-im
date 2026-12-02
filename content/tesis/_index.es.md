@@ -15,7 +15,7 @@ actualizado: "noviembre de 2026"
 4. **Exposición pública** de 15 días en la Escuela Internacional de Doctorado.
 5. **Nombramiento del tribunal** por el Comité de Área Doctoral. Tienes un máximo de **3 meses** para defender.
 6. **Defensa pública** y calificación.
-7. **Alta en TESEO:** rellenas el [formulario de alta](/documentos/Formulario_alta_TESEO.docx) con los datos de la tesis y del tribunal.
+7. **Alta en TESEO:** rellenas el [formulario de alta](/documentos/Formulario_alta_TESEO.docx) con los datos de la tesis y del tribunal y lo envías al gestor del programa ([ingenieriamecanica.industriales@upm.es](mailto:ingenieriamecanica.industriales@upm.es)).
 
 Detalles en [Requisitos de calidad](/tesis/requisitos/) y [Depósito y defensa](/tesis/deposito-defensa/).
 

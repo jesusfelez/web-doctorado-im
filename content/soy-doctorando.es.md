@@ -42,7 +42,7 @@ resumen: "Todo lo que necesitas en una página, **en el orden en que lo vas a ne
 
 <li><span class="r-cuando">Al final</span>
 <h3>Evaluación previa, depósito y defensa</h3>
-<p>Dos informes externos favorables, depósito, tribunal y defensa, todo en THESIS. Tras la defensa, alta de la tesis en TESEO.</p>
+<p>Dos informes externos favorables, depósito, tribunal y defensa, todo en THESIS. Tras la defensa, envía el formulario de alta en TESEO al gestor del programa (<a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a>).</p>
 <p class="r-enl"><a href="/tesis/deposito-defensa/">Depósito y defensa</a> · <a href="/tesis/defendidas/">Tesis defendidas</a></p></li>
 </ol>
 
@@ -51,7 +51,7 @@ resumen: "Todo lo que necesitas en una página, **en el orden en que lo vas a ne
 <div class="rejilla r2 descargas">
 <a class="tarjeta tarjeta-acceso" href="/documentos/Plan_investigacion_inicial_IM.docx"><h3>Plan de investigación inicial</h3><p>Word · bilingüe · antes del primer año</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_direccion_IM.docx"><h3>Carta de compromiso de dirección</h3><p>Word · bilingüe · la firma el director/a</p></a>
-<a class="tarjeta tarjeta-acceso" href="/documentos/Formulario_alta_TESEO.docx"><h3>Formulario de alta en TESEO</h3><p>Word · después de la defensa</p></a>
+<a class="tarjeta tarjeta-acceso" href="/documentos/Formulario_alta_TESEO.docx"><h3>Formulario de alta en TESEO</h3><p>Word · tras la defensa, se envía al gestor del programa</p></a>
 </div>
 
 ## ¿Dónde se tramita cada cosa?

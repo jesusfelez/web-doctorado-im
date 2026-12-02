@@ -42,7 +42,7 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 
 <li><span class="r-cuando">At the end</span>
 <h3>Pre-assessment, deposit and defence</h3>
-<p>Two favourable external reports, deposit, committee and defence, all in THESIS. After the defence, the thesis is registered in TESEO.</p>
+<p>Two favourable external reports, deposit, committee and defence, all in THESIS. After the defence, send the TESEO registration form to the programme manager (<a href="mailto:ingenieriamecanica.industriales@upm.es">ingenieriamecanica.industriales@upm.es</a>).</p>
 <p class="r-enl"><a href="/en/tesis/deposito-defensa/">Deposit and defence</a> · <a href="/en/tesis/defendidas/">Past PhD theses</a></p></li>
 </ol>
 
@@ -51,7 +51,7 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 <div class="rejilla r2 descargas">
 <a class="tarjeta tarjeta-acceso" href="/documentos/Plan_investigacion_inicial_IM.docx"><h3>Initial research plan</h3><p>Word · bilingual · before the end of year one</p></a>
 <a class="tarjeta tarjeta-acceso" href="/documentos/Carta_compromiso_direccion_IM.docx"><h3>Supervision commitment letter</h3><p>Word · bilingual · signed by the supervisor</p></a>
-<a class="tarjeta tarjeta-acceso" href="/documentos/Formulario_alta_TESEO.docx"><h3>TESEO registration form</h3><p>Word · in Spanish · after the defence</p></a>
+<a class="tarjeta tarjeta-acceso" href="/documentos/Formulario_alta_TESEO.docx"><h3>TESEO registration form</h3><p>Word · in Spanish · after the defence, send it to the programme manager</p></a>
 </div>
 
 ## Where is each procedure done?
