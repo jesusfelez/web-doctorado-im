@@ -37,7 +37,7 @@ resumen: "Todo lo que necesitas en una página, **en el orden en que lo vas a ne
 
 <li><span class="r-cuando">Durante la tesis</span>
 <h3>Estancia internacional y publicaciones</h3>
-<p>Una estancia de 3 meses en el extranjero te permite optar a la mención internacional. Solicita la autorización en THESIS antes de irte y sube allí el informe final al volver. Para defender necesitas al menos 1 punto en publicaciones JCR.</p>
+<p>Una estancia de 3 meses en el extranjero te permite optar a la mención internacional. En ese caso, solicita la autorización en THESIS antes de irte y sube allí el informe final al volver. Para defender necesitas al menos 1 punto en publicaciones JCR.</p>
 <p class="r-enl"><a href="/doctorandos/movilidad/">Movilidad</a> · <a href="/tesis/mencion-internacional/">Mención internacional</a> · <a href="/tesis/requisitos/">Requisitos de calidad</a></p></li>
 
 <li><span class="r-cuando">Al final</span>

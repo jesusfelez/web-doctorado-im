@@ -12,7 +12,7 @@ actualizado: "noviembre de 2026"
 {{< programa >}}
 - **Actividad formativa 4 (optativa):** estancia de investigación en un centro extranjero de al menos **480 horas (unos 3 meses)**.
 - Se recomienda a partir del **segundo curso** y en **tres meses seguidos**, aunque puede dividirse en varios periodos si la normativa lo permite.
-- Antes de la estancia, solicita la **autorización en THESIS**. Al terminar, sube a **THESIS** el **informe final** con el certificado del centro receptor, regístrala en el **Portal Científico** (**Académica → Estancias**) y refléjala en tu plan de investigación anual.
+- Regístrala en el **Portal Científico** (**Académica → Estancias**) con el certificado del centro receptor y refléjala en tu plan de investigación anual. Si optas a la **mención internacional**, solicita la **autorización en THESIS** antes de la estancia y sube allí el **informe final** al terminar.
 {{< /programa >}}
 
 Más información en [Movilidad](/doctorandos/movilidad/) y en [Mención internacional y cotutela](/tesis/mencion-internacional/).

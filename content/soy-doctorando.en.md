@@ -37,7 +37,7 @@ resumen: "Everything you need on one page, **in the order you will need it**. Ea
 
 <li><span class="r-cuando">During the thesis</span>
 <h3>International stay and publications</h3>
-<p>A 3-month stay abroad makes you eligible for the international mention. Request authorisation in THESIS before you go and upload the final report there when you return. To defend you need at least 1 point in JCR publications.</p>
+<p>A 3-month stay abroad makes you eligible for the international mention. In that case, request authorisation in THESIS before you go and upload the final report there when you return. To defend you need at least 1 point in JCR publications.</p>
 <p class="r-enl"><a href="/en/doctorandos/movilidad/">Mobility</a> · <a href="/en/tesis/mencion-internacional/">International mention</a> · <a href="/en/tesis/requisitos/">Quality requirements</a></p></li>
 
 <li><span class="r-cuando">At the end</span>

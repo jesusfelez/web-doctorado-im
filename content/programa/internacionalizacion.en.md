@@ -12,7 +12,7 @@ actualizado: "November 2026"
 {{< programa >}}
 - **Training activity 4 (optional):** research stay at an institution abroad of at least **480 hours (about 3 months)**.
 - We recommend doing it from the **second year** onwards and for **three consecutive months**, although it may be split into several periods where the regulations allow.
-- Before the stay, request **authorisation in THESIS**. Afterwards, upload the **final report** to **THESIS** with the host institution's certificate, record the stay in the **Portal Científico** (**Académica → Estancias**) and reflect it in your annual research plan.
+- Record the stay in the **Portal Científico** (**Académica → Estancias**) with the host institution's certificate and reflect it in your annual research plan. If you are applying for the **international mention**, request **authorisation in THESIS** before the stay and upload the **final report** there afterwards.
 {{< /programa >}}
 
 More information in [Mobility](/en/doctorandos/movilidad/) and [International mention and cotutelle](/en/tesis/mencion-internacional/).

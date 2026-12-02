@@ -53,7 +53,7 @@ Principios FAIR, publicación en abierto y repositorios (Zenodo, GitHub, GrabCAD
 ## Actividades optativas
 
 ### 4. Estancia en un centro extranjero
-Al menos **480 horas (unos 3 meses)**, preferiblemente a partir del **2.º curso** y en tres meses seguidos, aunque puede dividirse. Antes de la estancia, solicita la **autorización en THESIS**; al terminar, sube a **THESIS** el **informe final** con el certificado del centro receptor. Regístrala en el Portal Científico (**Académica → Estancias**) y refléjala en el plan anual. Más información en [Movilidad](/doctorandos/movilidad/).
+Al menos **480 horas (unos 3 meses)**, preferiblemente a partir del **2.º curso** y en tres meses seguidos, aunque puede dividirse. Regístrala en el Portal Científico (**Académica → Estancias**) con el certificado del centro receptor y refléjala en el plan anual. Si optas a la **mención internacional**, solicita además la **autorización en THESIS** antes de la estancia y sube allí el **informe final** al terminar. Más información en [Movilidad](/doctorandos/movilidad/).
 
 ### 5. Formación específica de la línea
 Seminarios o cursos especializados que propone tu director/a y aprueba la **Comisión Académica**: hasta 1 ECTS por seminario y un máximo de 6 ECTS.

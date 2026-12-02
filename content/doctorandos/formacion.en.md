@@ -53,7 +53,7 @@ FAIR principles, open-access publishing and repositories (Zenodo, GitHub, GrabCA
 ## Optional activities
 
 ### 4. Stay at an institution abroad
-At least **480 hours (about 3 months)**, preferably from the **2nd year** onwards and for three consecutive months, although it can be split. Before the stay, request **authorisation in THESIS**; afterwards, upload the **final report** to **THESIS** with the host institution's certificate. Record it in the Portal Científico (**Académica → Estancias**) and reflect it in your annual plan. More information in [Mobility](/en/doctorandos/movilidad/).
+At least **480 hours (about 3 months)**, preferably from the **2nd year** onwards and for three consecutive months, although it can be split. Record it in the Portal Científico (**Académica → Estancias**) with the host institution's certificate and reflect it in your annual plan. If you are applying for the **international mention**, also request **authorisation in THESIS** before the stay and upload the **final report** there afterwards. More information in [Mobility](/en/doctorandos/movilidad/).
 
 ### 5. Specific training in your research line
 Specialised seminars or courses proposed by your supervisor and approved by the **Academic Committee**: up to 1 ECTS per seminar and a maximum of 6 ECTS.
