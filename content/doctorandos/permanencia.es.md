@@ -22,7 +22,7 @@ actualizado: "noviembre de 2026"
 - Se cuenta **desde la fecha de matrícula hasta la fecha de depósito** de la tesis.
 - **Prórroga:** si no has pedido el depósito, puedes solicitar a la Comisión Académica **un año más**, siempre **antes de que termine el plazo**.
 - **Interrumpen el plazo:** incapacidad temporal, nacimiento, adopción, guarda con fines de adopción, acogimiento, riesgo durante el embarazo o la lactancia, violencia de género y otras situaciones previstas en la normativa.
-- **Baja temporal:** puedes pedir bajas temporales de **hasta dos años en total**, justificadas ante la Comisión Académica.
+- **Baja temporal:** por causa sobrevenida (las situaciones anteriores, acreditadas en 30 días) o discrecional (una sola, de hasta un año ampliable a otro; no en el primer curso ni durante la prórroga). **El tiempo de baja no cuenta para el plazo máximo.** Las actividades realizadas durante una baja discrecional no cuentan para tu formación doctoral. Más detalle en la [normativa de permanencia de la UPM](https://www.upm.es/gsfs/SFS12774) (Capítulo 4).
 {{< /general >}}
 
 {{< clave >}}**¿Empezaste antes del 19 de julio de 2023?** El RD 576/2023 establece que a quienes ya habían iniciado el doctorado cuando entró en vigor se les aplica la regulación vigente al empezar (por ejemplo, 3 años a tiempo completo y 5 a tiempo parcial, con sus prórrogas). La excepción es el régimen de **tribunal, defensa y evaluación de la tesis**, que se aplica a todos desde el curso **2024-25**. Si tienes dudas sobre tu caso, escribe a la secretaría del programa.{{< /clave >}}

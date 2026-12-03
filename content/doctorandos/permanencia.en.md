@@ -22,7 +22,7 @@ actualizado: "November 2026"
 - The period runs **from the enrolment date to the thesis submission date**.
 - **Extension:** if you have not yet requested submission, you can ask the Academic Committee for **one more year**, always **before the deadline expires**.
 - **The period is suspended by:** temporary incapacity, birth, adoption, foster care, risk during pregnancy or breastfeeding, gender-based violence and other situations provided for in the regulations.
-- **Temporary leave:** you can request temporary leave of **up to two years in total**, justified to the Academic Committee.
+- **Temporary leave:** for supervening reasons (the situations above, documented within 30 days) or discretionary (only once, for up to one year extendable by another; not in the first year or during an extension). **Time on leave does not count towards the maximum period.** Activities carried out during discretionary leave do not count towards your doctoral training. More details in the [UPM continuation regulations](https://www.upm.es/gsfs/SFS12774) (Chapter 4).
 {{< /general >}}
 
 {{< clave >}}**Did you start before 19 July 2023?** Royal Decree 576/2023 provides that candidates who had already started their doctorate when it came into force keep the rules in force when they started (for example, 3 years full time and 5 part time, with their extensions). The exception is the rules on the **examination committee, defence and assessment of the thesis**, which apply to everyone from the **2024-25** academic year. If you are unsure about your case, write to the programme office.{{< /clave >}}
