@@ -98,13 +98,6 @@ investigadores:
     lineas: [1]
     perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/309633"
     orcid: "https://orcid.org/0000-0003-0284-7179"
-  - nombre: "Pedro"
-    apellidos: "Cobo Parra"
-    grupo: "colab"
-    afiliacion: "CSIC"
-    lineas: [2]
-    perfil: ""
-    orcid: "https://orcid.org/0000-0002-3406-1122"
   - nombre: "Francisco"
     apellidos: "Cordovilla Baró"
     grupo: "nucleo"
@@ -455,13 +448,6 @@ investigadores:
     lineas: [2]
     perfil: ""
     orcid: "https://orcid.org/0000-0003-0573-0689"
-  - nombre: "Enrique Fernando"
-    apellidos: "Riera Franco de Sarabia"
-    grupo: "colab"
-    afiliacion: "CSIC"
-    lineas: [2]
-    perfil: ""
-    orcid: "https://orcid.org/0000-0001-7434-404X"
   - nombre: "Benito"
     apellidos: "del Río López"
     grupo: "nucleo"
@@ -469,13 +455,6 @@ investigadores:
     lineas: [6]
     perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/331854"
     orcid: "https://orcid.org/0000-0001-7722-7033"
-  - nombre: "José"
-    apellidos: "Ríos Chueco"
-    grupo: "nucleo"
-    afiliacion: "UPM"
-    lineas: [3]
-    perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/307386"
-    orcid: "https://orcid.org/0000-0003-2115-9945"
   - nombre: "Eduardo"
     apellidos: "Rocon de Lima"
     grupo: "colab"
