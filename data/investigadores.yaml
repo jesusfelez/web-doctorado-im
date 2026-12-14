@@ -462,6 +462,13 @@ investigadores:
     lineas: [5]
     perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/332807"
     orcid: "https://orcid.org/0000-0001-9618-2176"
+  - nombre: "Rocío"
+    apellidos: "Rodríguez Rivero"
+    grupo: "nucleo"
+    afiliacion: "UPM"
+    lineas: [3]
+    perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/310253"
+    orcid: "https://orcid.org/0000-0002-6045-6662"
   - nombre: "Ignacio"
     apellidos: "Romero Olleros"
     grupo: "nucleo"
