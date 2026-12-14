@@ -35,7 +35,7 @@ Titulaciones parcialmente relacionadas con las líneas del programa, por ejemplo
 
 {{< programa >}}
 - Entre **2 y 3 asignaturas (6 a 9 ECTS)** según tu formación y experiencia previas.
-- Se eligen entre estas asignaturas del **Máster Universitario en Ingeniería Mecánica de la UPM**:
+- Se eligen entre estas asignaturas del **[Máster Universitario en Ingeniería Mecánica de la UPM](https://www.industriales.upm.es/docencia/master-en-ingenieria-mecanica/)**:
   - Ingeniería mecánica asistida por computador
   - Métodos de simulación avanzada
   - Diseño de sistemas de fabricación

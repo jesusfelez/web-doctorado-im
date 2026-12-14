@@ -12,6 +12,8 @@ paises:
     centros: ["Università degli Studi di Pavia (Pavia)", "Politecnico di Torino (Turin)", "Istituto di Ricerca sui Motori – CNR (Naples)"]
   - pais: "Japan"
     centros: ["Institute of Science Tokyo, formerly Tokyo Institute of Technology (Tokyo)"]
+  - pais: "Mexico"
+    centros: ["Tecnológico de Monterrey (Monterrey)"]
   - pais: "Netherlands"
     centros: ["University of Twente (Enschede)"]
   - pais: "Norway"

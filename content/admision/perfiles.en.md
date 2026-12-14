@@ -35,7 +35,7 @@ Degrees partly related to the programme's research lines, for example:
 
 {{< programa >}}
 - Between **2 and 3 courses (6 to 9 ECTS)** depending on your previous training and experience.
-- They are chosen from the following courses of the **UPM Master's Degree in Mechanical Engineering**:
+- They are chosen from the following courses of the **[UPM Master's Degree in Mechanical Engineering](https://www.industriales.upm.es/docencia/master-en-ingenieria-mecanica/)** (website in Spanish):
   - Computer-aided mechanical engineering
   - Advanced simulation methods
   - Manufacturing systems design
