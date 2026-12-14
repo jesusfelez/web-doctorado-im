@@ -30,7 +30,7 @@ Al terminar el doctorado serás capaz de concebir, diseñar y llevar a cabo un p
 ## Resultados
 
 - **Inserción laboral del 100 %** de los doctores, en universidades, centros de investigación y empresas.
-- **20 tesis defendidas** en 2023-24, 18 con *cum laude*.
+- Una media de **12 tesis defendidas al año** en los últimos cinco años (2021-2025).
 - Desde 2022, el **40 %** de las tesis defendidas (22 de 56) ha obtenido la **mención internacional**.
 - El área de Ingeniería Mecánica de la UPM figura de forma habitual entre las mejores del mundo en el *QS World University Rankings by Subject*.
 

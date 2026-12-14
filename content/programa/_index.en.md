@@ -31,7 +31,7 @@ On completing the doctorate you will be able to conceive, design and carry out a
 
 - **100% employment** of our doctors, in universities, research centres and companies.
 - Since 2022, **40%** of the theses defended (22 of 56) have obtained the **international mention**.
-- **20 theses defended** in 2023-24, 18 with *cum laude*.
+- An average of **12 theses defended per year** over the last five years (2021-2025).
 - Mechanical Engineering at UPM regularly ranks among the world's best in the *QS World University Rankings by Subject*.
 
 ## Find out more
