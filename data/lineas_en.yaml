@@ -63,4 +63,4 @@ lineas:
       - "Laser processing for photovoltaic devices"
       - "Micro/nanophotonics, biophotonics and biosensors"
       - "Advanced optical characterisation and remote sensing"
-    grupos: [{nombre: "Laser Centre", url: "https://blogs.upm.es/centrolaserupm/en/"}, {nombre: "Laser Engineering and Applications Research Group", url: "https://www.upm.es/recursosidi/map/grupo-de-investigacion-en-ingenieria-y-aplicaciones-del-laser/"}, {nombre: "Optics, Photonics and Biophotonics Research Group"}]
+    grupos: [{nombre: "Laser Centre", url: "https://blogs.upm.es/centrolaserupm/en/"}, {nombre: "Laser Engineering and Applications Research Group", url: "https://www.upm.es/recursosidi/map/grupo-de-investigacion-en-ingenieria-y-aplicaciones-del-laser/"}, {nombre: "Advanced Laser Manufacturing Research Group", url: "https://blogs.upm.es/centrolaserupm/en/advanced-laser-manufacturing-group/"}, {nombre: "Optics, Photonics and Biophotonics Research Group"}]
