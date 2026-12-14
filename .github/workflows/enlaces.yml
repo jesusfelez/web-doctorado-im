@@ -28,10 +28,11 @@ jobs:
           hugo --quiet
       - name: Comprobar enlaces
         id: lychee
+        timeout-minutes: 20
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --no-progress --max-concurrency 8 --timeout 30 --max-retries 2
+            --no-progress --max-concurrency 8 --timeout 20 --max-retries 1 --retry-wait-time 2
             --accept 200..=299,403,429
             './public/**/*.html'
           output: ./informe-enlaces.md
