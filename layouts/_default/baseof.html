@@ -2,6 +2,7 @@
 <html lang="{{ site.Language.Lang }}">
 <head>
   <meta charset="utf-8">
+  {{ if eq .Kind "404" }}<base href="{{ site.Params.urlPublica }}"><meta name="robots" content="noindex">{{ end }}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Params.tituloPortada | default site.Title }}{{ else }}{{ .Title }} | {{ site.Params.tituloCorto | default site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | truncate 160 }}{{ else }}{{ site.Params.descripcion }}{{ end }}{{ end }}">
