@@ -19,4 +19,5 @@ actualizado: "November 2026"
 - **Types:** *programme researcher* (UPM lecturer or researcher, or from an entity with an agreement with the Doctoral School) and *collaborating researcher* (a PhD holder linked on an occasional basis to supervise a specific thesis, whether or not from UPM).
 - **Requirement to join:** hold a PhD and an **active six-year research period (sexenio)** (obtained in the last six years, or five or more in total) or equivalent scientific output under CNEAI criteria. For co-supervision with companies or public administrations, a PhD holder with a long research and innovation career may join as a collaborator.
 - **Application in THESIS:** application form, justification of the requirements, updated CV and ORCID (and authorisation from your institution if you are not from UPM).
+- **If you do not have a UPM account:** you cannot log in to THESIS until you have one. Ask the programme coordinator to request a **service account** for you from the Doctoral School ([doctorado@upm.es](mailto:doctorado@upm.es)), giving your full name, ID card or passport number and a contact email.
 {{< /general >}}
