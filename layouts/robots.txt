@@ -1,0 +1,5 @@
+{{- $base := strings.TrimSuffix "/" site.Params.urlPublica -}}
+User-agent: *
+{{ if site.Params.noindex }}Disallow: /{{ else }}Disallow: /admin/{{ end }}
+
+Sitemap: {{ $base }}/sitemap.xml

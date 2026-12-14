@@ -1,6 +1,6 @@
 ---
 title: "Criterios de admisión"
-description: "Cómo valora la Comisión Académica las solicitudes de admisión."
+description: "Criterios con los que la Comisión Académica valora las solicitudes de admisión al Doctorado en Ingeniería Mecánica de la UPM: expediente, experiencia, inglés y entrevista."
 resumen: "La Comisión Académica ordena las solicitudes según el **expediente (70 %)**, la **experiencia (10 %)**, el **inglés por encima de B2 (10 %)** y la **entrevista y carta de motivación (10 %)**."
 weight: 30
 leyenda: true

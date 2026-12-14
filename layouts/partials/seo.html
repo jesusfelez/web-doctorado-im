@@ -1,0 +1,66 @@
+{{- /* SEO: URL canónica, idiomas alternativos, Open Graph y datos estructurados.
+     La dirección pública sale de site.Params.urlPublica (ver hugo.toml y config/dimec/). */ -}}
+{{- $base := strings.TrimSuffix "/" site.Params.urlPublica -}}
+{{- $canon := printf "%s%s" $base .RelPermalink -}}
+{{- $desc := "" -}}{{- with .Description }}{{ $desc = . }}{{ else }}{{ with .Summary }}{{ $desc = . | plainify | truncate 160 }}{{ else }}{{ $desc = site.Params.descripcion }}{{ end }}{{ end -}}
+{{- $img := printf "%s/img/og-doctorado-im.png" $base -}}
+{{- $titulo := cond .IsHome (site.Params.tituloPortada | default site.Title) .Title -}}
+  <link rel="canonical" href="{{ $canon }}">
+  {{- range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ $base }}{{ .RelPermalink }}">
+  {{- if eq .Language.Lang "es" }}
+  <link rel="alternate" hreflang="x-default" href="{{ $base }}{{ .RelPermalink }}">{{ end }}
+  {{- end }}
+  {{- if site.Params.noindex }}
+  <meta name="robots" content="noindex, follow">{{ end }}
+  {{- with site.Params.verificacionGoogle }}
+  <meta name="google-site-verification" content="{{ . }}">{{ end }}
+  {{- with site.Params.verificacionBing }}
+  <meta name="msvalidate.01" content="{{ . }}">{{ end }}
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+  <meta property="og:site_name" content="{{ site.Title }} · UPM">
+  <meta property="og:title" content="{{ $titulo }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ $canon }}">
+  <meta property="og:image" content="{{ $img }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="{{ if eq site.Language.Lang "es" }}es_ES{{ else }}en_GB{{ end }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $titulo }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $img }}">
+{{- if .IsHome }}
+  <script type="application/ld+json">
+{{ dict
+  "@context" "https://schema.org"
+  "@type" "EducationalOccupationalProgram"
+  "name" site.Title
+  "alternateName" (cond (eq site.Language.Lang "es") (slice "Doctorado en Ingeniería Mecánica UPM" "PhD in Mechanical Engineering UPM") (slice "PhD in Mechanical Engineering UPM" "Doctorado en Ingeniería Mecánica UPM"))
+  "description" $desc
+  "url" $canon
+  "image" $img
+  "inLanguage" (slice "es" "en")
+  "educationalCredentialAwarded" (cond (eq site.Language.Lang "es") "Título de Doctor/a por la Universidad Politécnica de Madrid" "PhD degree, Universidad Politécnica de Madrid")
+  "educationalProgramMode" "full-time, part-time"
+  "timeToComplete" "P4Y"
+  "programPrerequisites" (cond (eq site.Language.Lang "es") "Grado y máster universitario (300 ECTS) o equivalente" "Bachelor's and master's degree (300 ECTS) or equivalent")
+  "occupationalCategory" "Investigación en ingeniería mecánica"
+  "provider" (dict
+      "@type" "CollegeOrUniversity"
+      "name" "Universidad Politécnica de Madrid"
+      "url" "https://www.upm.es/"
+      "department" (dict "@type" "Organization" "name" "Escuela Técnica Superior de Ingenieros Industriales (ETSII)" "url" "https://www.industriales.upm.es/"
+          "address" (dict "@type" "PostalAddress" "streetAddress" "C/ José Gutiérrez Abascal, 2" "postalCode" "28006" "addressLocality" "Madrid" "addressCountry" "ES"))
+      "email" site.Params.email)
+  | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+{{- else }}
+  {{- $migas := slice (dict "@type" "ListItem" "position" 1 "name" (i18n "inicio" | default "Inicio") "item" (printf "%s%s" $base site.Home.RelPermalink)) -}}
+  {{- $n := 2 -}}
+  {{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $migas = $migas | append (dict "@type" "ListItem" "position" $n "name" .Title "item" (printf "%s%s" $base .RelPermalink)) }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
+  {{- $migas = $migas | append (dict "@type" "ListItem" "position" $n "name" .Title "item" $canon) }}
+  <script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $migas | jsonify (dict "indent" "  ") | safeJS }}
+  </script>
+{{- end }}

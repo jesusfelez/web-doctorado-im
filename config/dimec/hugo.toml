@@ -1,0 +1,5 @@
+# Compilación para el alojamiento definitivo en el servidor del Departamento:
+#   hugo --environment dimec
+# Si se activa HTTPS en el servidor, cambiar http por https.
+[params]
+  urlPublica = "http://dimec.etsii.upm.es/doctorado/"

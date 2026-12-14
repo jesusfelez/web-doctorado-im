@@ -1,4 +1,4 @@
 ---
 title: "Inicio"
-description: "Programa de Doctorado en Ingeniería Mecánica de la Universidad Politécnica de Madrid (ETS de Ingenieros Industriales)."
+description: "Doctorado en Ingeniería Mecánica de la Universidad Politécnica de Madrid (ETSI Industriales): seis líneas de investigación, admisión, investigadores y tesis."
 ---

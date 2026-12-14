@@ -1,4 +1,4 @@
 ---
 title: "Home"
-description: "PhD Programme in Mechanical Engineering at Universidad Politécnica de Madrid (School of Industrial Engineering, ETSII)."
+description: "PhD in Mechanical Engineering at Universidad Politécnica de Madrid (UPM, School of Industrial Engineering): six research lines, admission, supervisors and theses."
 ---

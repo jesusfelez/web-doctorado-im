@@ -7,8 +7,18 @@ baseURL = "/"
 defaultContentLanguage = "es"
 defaultContentLanguageInSubdir = false   # castellano en la raíz, inglés en /en/
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]   # sin etiquetas ni categorías
 # Enlaces relativos: la web funciona igual en local, en /doctorado/ o en otro dominio
 relativeURLs = true
+
+# Dirección pública de la web: se usa en la URL canónica, el sitemap, robots.txt y Open Graph.
+# La versión que se aloja en el Departamento se compila con:  hugo --environment dimec
+# (config/dimec/hugo.toml cambia esta dirección).
+[params]
+  urlPublica = "https://jesusfelez.github.io/web-doctorado-im/"
+  noindex = false            # true = pedir a los buscadores que no indexen esta copia
+  verificacionGoogle = ""    # código de Google Search Console (meta google-site-verification)
+  verificacionBing = ""      # código de Bing Webmaster Tools
 
 
 [markup.goldmark.renderer]
@@ -37,6 +47,8 @@ relativeURLs = true
   email = "ingenieriamecanica.industriales@upm.es"
   email2 = "PD.mecanica@upm.es"
   codigoRUCT = "5600706"
+  tituloPortada = "Doctorado en Ingeniería Mecánica | UPM · ETSI Industriales (Madrid)"
+  tituloCorto = "Doctorado en Ingeniería Mecánica UPM"
 
 [languages.en]
   languageName = "English"
@@ -48,6 +60,8 @@ relativeURLs = true
   universidad = "Universidad Politécnica de Madrid"
   centro = "School of Industrial Engineering (ETSII)"
   departamento = "Department of Mechanical Engineering"
+  tituloPortada = "PhD in Mechanical Engineering | UPM · ETSII (Madrid, Spain)"
+  tituloCorto = "PhD Mechanical Engineering UPM"
   direccion = "C/ José Gutiérrez Abascal, 2 · 28006 Madrid"
   email = "ingenieriamecanica.industriales@upm.es"
   email2 = "PD.mecanica@upm.es"
