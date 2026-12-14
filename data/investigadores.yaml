@@ -466,7 +466,7 @@ investigadores:
     apellidos: "Rodríguez Rivero"
     grupo: "nucleo"
     afiliacion: "UPM"
-    lineas: [3]
+    lineas: [5]
     perfil: "https://portalcientifico.upm.es/es/ipublic/researcher/310253"
     orcid: "https://orcid.org/0000-0002-6045-6662"
   - nombre: "Ignacio"
