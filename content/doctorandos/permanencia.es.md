@@ -4,7 +4,7 @@ description: "Duración máxima del doctorado, prórrogas y bajas temporales seg
 resumen: "Desde el RD 576/2023 tienes como máximo **4 años a tiempo completo** o **7 años a tiempo parcial**, desde la matrícula hasta el depósito de la tesis, más **1 año de prórroga** si la autoriza la Comisión Académica."
 weight: 10
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Duración máxima

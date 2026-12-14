@@ -4,7 +4,7 @@ description: "Estancias de investigación en el extranjero: requisitos, acredita
 resumen: "La estancia internacional es **optativa** en el programa, pero **obligatoria para la mención internacional**: al menos **3 meses** en una institución extranjera."
 weight: 40
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 {{< plataforma p="thesis" >}}Solo si optas a la mención internacional: solicitud de autorización (pre-estancia) antes de la estancia e informe final (post-estancia) después{{< /plataforma >}}

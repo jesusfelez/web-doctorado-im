@@ -4,7 +4,7 @@ subtitulo: "De la evaluación previa a la defensa"
 description: "Requisitos, evaluación previa, depósito y defensa de la tesis doctoral en el programa."
 resumen: "Para defender necesitas **al menos 1 punto en publicaciones JCR (máximo 2 artículos)**, **dos informes favorables de expertos externos a la UPM** y la **evaluación positiva de todos tus planes anuales**."
 weight: 40
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## El camino hasta la defensa

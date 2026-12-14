@@ -4,7 +4,7 @@ description: "Supervision agreement, research and personal training plan, activi
 resumen: "Every year the Academic Committee assesses your **research plan** and your **activity record**. You need a **positive assessment** to continue in the programme."
 weight: 20
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## 1. Supervision agreement

@@ -4,7 +4,7 @@ description: "Research stays of the programme's PhD students at institutions abr
 resumen: "Since 2022, **40%** of our theses (22 of 56) have obtained the **international mention**. A stay abroad is an optional training activity of the programme, but it is compulsory if you want that mention."
 weight: 40
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Research stays

@@ -4,7 +4,7 @@ description: "Titulaciones de acceso preferente y titulaciones que requieren com
 resumen: "Si vienes de una ingeniería afín a la mecánica, accedes **directamente**. Si tu titulación solo está parcialmente relacionada, cursarás **2 o 3 asignaturas (6–9 ECTS)** del Máster en Ingeniería Mecánica de la UPM durante el primer año."
 weight: 20
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Perfiles de acceso preferentes (acceso directo)

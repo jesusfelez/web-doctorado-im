@@ -4,7 +4,7 @@ description: "Degrees with direct access and degrees that require bridging cours
 resumen: "If you come from an engineering degree related to mechanical engineering, you are admitted **directly**. If your degree is only partly related, you will take **2 or 3 courses (6–9 ECTS)** from the UPM Master's in Mechanical Engineering during your first year."
 weight: 20
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Preferred entry profiles (direct access)

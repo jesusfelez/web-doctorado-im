@@ -4,7 +4,7 @@ description: "Research stays abroad: requirements, certification and funding."
 resumen: "An international stay is **optional** in the programme but **compulsory for the international mention**: at least **3 months** at an institution abroad."
 weight: 40
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 {{< plataforma p="thesis" >}}Only if you are applying for the international mention: authorisation request (pre-stay) before the stay and final report (post-stay) afterwards{{< /plataforma >}}

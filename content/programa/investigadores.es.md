@@ -3,7 +3,7 @@ title: "Investigadores"
 description: "Investigadores que participan en el Programa de Doctorado en Ingeniería Mecánica."
 resumen: "Investigadores doctores que pueden dirigir o codirigir tesis en el programa. Busca por nombre, institución o línea."
 weight: 30
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 {{< clave >}}¿Diriges o tutorizas tesis? Consulta la **[guía paso a paso del investigador/a](/soy-investigador/)**.{{< /clave >}}

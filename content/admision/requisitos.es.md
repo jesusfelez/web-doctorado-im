@@ -4,7 +4,7 @@ description: "Títulos que dan acceso al doctorado según el RD 99/2011 y requis
 resumen: "Con carácter general necesitas **grado + máster oficiales con al menos 300 ECTS** en total. Además, nuestro programa exige **inglés B2** y el **aval de un investigador** del programa."
 weight: 10
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Requisitos generales

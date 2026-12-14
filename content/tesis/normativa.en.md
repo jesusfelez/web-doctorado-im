@@ -3,7 +3,7 @@ title: "Regulations"
 description: "National and UPM regulations applicable to doctoral studies, and official programme documents."
 resumen: "The basic regulation is **Royal Decree 99/2011**, amended by **Royal Decree 576/2023**. It is implemented by **UPM doctoral regulations** and the programme's **verified report**. Most documents are available in Spanish only."
 weight: 60
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## National regulations

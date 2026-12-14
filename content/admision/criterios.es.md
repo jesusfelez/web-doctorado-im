@@ -4,7 +4,7 @@ description: "Criterios con los que la Comisión Académica valora las solicitud
 resumen: "La Comisión Académica ordena las solicitudes según el **expediente (70 %)**, la **experiencia (10 %)**, el **inglés por encima de B2 (10 %)** y la **entrevista y carta de motivación (10 %)**."
 weight: 30
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 {{< programa titulo="Baremo de admisión del programa" >}}

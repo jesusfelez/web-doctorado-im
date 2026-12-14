@@ -5,7 +5,7 @@ description: "Overview of the access and admission process for the PhD Programme
 resumen: "The **UPM International Doctoral School (EID)** handles applications and checks the legal requirements. Our **Academic Committee** assesses your application. You need **B2 English** and the **endorsement of a programme researcher**."
 weight: 20
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## The process in 5 steps

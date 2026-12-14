@@ -4,7 +4,7 @@ description: "Actividades formativas obligatorias y optativas del programa tras 
 resumen: "Tienes **3 actividades obligatorias de 1 ECTS** cada una: información y documentación científica, gestión de la I+D+i y ciencia abierta. Además hay **2 optativas**: estancia internacional y formación específica de tu línea."
 weight: 30
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 {{< general fuente="RD 99/2011, art. 4" >}}

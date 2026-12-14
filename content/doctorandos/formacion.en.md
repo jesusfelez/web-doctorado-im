@@ -4,7 +4,7 @@ description: "Compulsory and optional training activities of the programme after
 resumen: "You have **3 compulsory activities of 1 ECTS** each: scientific information and documentation, R&D&I management and open science. There are also **2 optional** ones: an international stay and specific training in your research line."
 weight: 30
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 {{< general fuente="RD 99/2011, art. 4" >}}

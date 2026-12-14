@@ -4,7 +4,7 @@ subtitulo: "From pre-assessment to defence"
 description: "Requirements, pre-assessment, submission and defence of the doctoral thesis in the programme."
 resumen: "To defend you need **at least 1 point in JCR publications (maximum 2 papers)**, **two favourable reports from experts outside UPM** and a **positive assessment of all your annual plans**."
 weight: 40
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## The path to the defence

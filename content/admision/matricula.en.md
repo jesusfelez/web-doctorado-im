@@ -4,7 +4,7 @@ description: "Deadlines, annual enrolment and full-time or part-time study."
 resumen: "Applications, deadlines and enrolment are managed by the **UPM International Doctoral School**. While you are in the programme you enrol **every academic year** (academic supervision fee)."
 weight: 40
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Deadlines and application

@@ -4,7 +4,7 @@ description: "Compromiso de supervisión, plan de investigación y de formación
 resumen: "Cada curso la Comisión Académica evalúa tu **plan de investigación** y tu **documento de actividades**. Necesitas una **evaluación positiva** para seguir en el programa."
 weight: 20
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## 1. Compromiso de supervisión

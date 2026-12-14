@@ -4,7 +4,7 @@ description: "Degrees giving access to doctoral studies under Royal Decree 99/20
 resumen: "As a general rule you need **official bachelor's + master's degrees totalling at least 300 ECTS**. Our programme also requires **B2 English** and the **endorsement of a programme researcher**."
 weight: 10
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## General requirements

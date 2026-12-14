@@ -2,7 +2,7 @@
 title: "FAQ"
 description: "Short answers to the most common questions about admission, enrolment, monitoring, mobility and the thesis in the programme."
 resumen: "Short answers to the most common questions, grouped by topic. Click a question to see the answer. Some come from the [International Doctoral School FAQ](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes) (in Spanish)."
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Access and admission

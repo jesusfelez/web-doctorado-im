@@ -4,7 +4,7 @@ description: "Maximum length of the doctorate, extensions and temporary leave un
 resumen: "Since Royal Decree 576/2023 you have a maximum of **4 years full time** or **7 years part time** from enrolment to thesis submission, plus a **1-year extension** if the Academic Committee authorises it."
 weight: 10
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Maximum duration

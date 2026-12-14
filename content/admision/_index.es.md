@@ -5,7 +5,7 @@ description: "Resumen del proceso de acceso y admisión al Programa de Doctorado
 resumen: "La **Escuela Internacional de Doctorado (EID) de la UPM** gestiona la solicitud y comprueba los requisitos legales. Nuestra **Comisión Académica** valora tu candidatura. Necesitas **inglés B2** y el **aval de un investigador** del programa."
 weight: 20
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## El proceso en 5 pasos

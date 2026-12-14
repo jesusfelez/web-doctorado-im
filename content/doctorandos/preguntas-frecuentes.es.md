@@ -2,7 +2,7 @@
 title: "Preguntas frecuentes"
 description: "Respuestas breves a las dudas más habituales sobre admisión, matrícula, seguimiento, movilidad y tesis en el programa."
 resumen: "Respuestas breves a las dudas más habituales, ordenadas por temas. Pulsa en cada pregunta para ver la respuesta. Algunas proceden de las [preguntas frecuentes de la Escuela Internacional de Doctorado](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/preguntas_frecuentes)."
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Acceso y admisión

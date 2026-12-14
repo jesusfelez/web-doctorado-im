@@ -4,7 +4,7 @@ description: "Steps to submit and defend the thesis: documents, public display, 
 resumen: "After a favourable pre-assessment: **pay the fee** and submit the final version with your **reply to the reviewers** and the **proposed examination committee**. Once the committee is appointed you have **3 months** to defend. After the defence, you **register the thesis in TESEO**."
 weight: 30
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 ## Before requesting submission

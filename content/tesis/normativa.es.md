@@ -3,7 +3,7 @@ title: "Normativa"
 description: "Normativa estatal y de la UPM aplicable a los estudios de doctorado, y documentos oficiales del programa."
 resumen: "La normativa básica es el **RD 99/2011**, modificado por el **RD 576/2023**. La desarrollan la **normativa de doctorado de la UPM** y la **memoria verificada** del programa."
 weight: 60
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Normativa estatal

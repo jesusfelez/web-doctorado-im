@@ -4,7 +4,7 @@ description: "Pasos para depositar y defender la tesis: documentación, exposici
 resumen: "Tras la evaluación previa favorable: **pagas la tasa** y presentas la versión final con la **respuesta a los evaluadores** y la **propuesta de tribunal**. Desde que se nombra el tribunal tienes **3 meses** para defender. Tras la defensa, **das de alta la tesis en TESEO**."
 weight: 30
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Antes de solicitar el depósito

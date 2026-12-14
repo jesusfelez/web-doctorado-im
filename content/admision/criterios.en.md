@@ -4,7 +4,7 @@ description: "How the Academic Committee assesses applications to the PhD in Mec
 resumen: "The Academic Committee ranks applications by **academic record (70 %)**, **experience (10 %)**, **English above B2 (10 %)** and **interview and motivation letter (10 %)**."
 weight: 30
 leyenda: true
-actualizado: "November 2026"
+actualizado: "December 2026"
 ---
 
 {{< programa titulo="Programme admission scale" >}}

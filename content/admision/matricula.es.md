@@ -4,7 +4,7 @@ description: "Plazos, matrícula anual y dedicación a tiempo completo o parcial
 resumen: "La solicitud, los plazos y la matrícula los gestiona la **Escuela Internacional de Doctorado de la UPM**. Mientras estés en el programa, te matriculas **cada curso** (tutela académica)."
 weight: 40
 leyenda: true
-actualizado: "noviembre de 2026"
+actualizado: "diciembre de 2026"
 ---
 
 ## Plazos y solicitud
