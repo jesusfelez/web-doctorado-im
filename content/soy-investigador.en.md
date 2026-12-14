@@ -7,7 +7,7 @@ resumen: "What the programme expects from you as a **supervisor or tutor**, in t
 <ol class="ruta">
 <li><span class="r-cuando">To supervise in the programme</span>
 <h3>Join and keep your profile up to date</h3>
-<p>Joining and leaving are processed in THESIS. You need a PhD and an active sexenio or equivalent output: see <a href="/en/programa/investigadores/#altas-bajas">requirements, types and conditions to remain</a>. Check that your ORCID and research line are correct in the list.</p>
+<p>Joining is processed in THESIS. You need a PhD and an active sexenio or equivalent output: see <a href="/en/programa/investigadores/#altas-bajas">requirements and types of researcher</a>. Check that your ORCID and research line are correct in the list.</p>
 <p class="r-enl"><a href="/en/programa/investigadores/">Researchers</a> · <a href="/en/programa/lineas/">Research lines</a></p></li>
 
 <li><span class="r-cuando">Before admission</span>

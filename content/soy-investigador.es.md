@@ -7,7 +7,7 @@ resumen: "Lo que el programa espera de ti como **director/a o tutor/a**, en el o
 <ol class="ruta">
 <li><span class="r-cuando">Para dirigir en el programa</span>
 <h3>Date de alta y mantén tu perfil al día</h3>
-<p>El alta y la baja se tramitan en THESIS. Necesitas ser doctor/a con sexenio activo o producción equivalente: consulta <a href="/programa/investigadores/#altas-bajas">requisitos, tipos y condiciones de permanencia</a>. Revisa que tu ORCID y tu línea de investigación estén bien en el listado.</p>
+<p>El alta se tramita en THESIS. Necesitas ser doctor/a con sexenio activo o producción equivalente: consulta <a href="/programa/investigadores/#altas-bajas">requisitos y tipos de investigador</a>. Revisa que tu ORCID y tu línea de investigación estén bien en el listado.</p>
 <p class="r-enl"><a href="/programa/investigadores/">Investigadores</a> · <a href="/programa/lineas/">Líneas</a></p></li>
 
 <li><span class="r-cuando">Antes de la admisión</span>
