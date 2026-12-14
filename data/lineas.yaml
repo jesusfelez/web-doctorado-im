@@ -63,4 +63,4 @@ lineas:
       - "Procesado láser para dispositivos fotovoltaicos"
       - "Micro/nanofotónica, biofotónica y biosensores"
       - "Caracterización óptica avanzada y detección remota"
-    grupos: [{nombre: "Centro Láser", url: "https://blogs.upm.es/centrolaserupm/"}, {nombre: "GI Ingeniería y Aplicaciones del Láser", url: "https://blogs.upm.es/centrolaserupm/grupo-de-ingenieria-y-aplicaciones-del-laser/"}, {nombre: "GI Óptica, Fotónica y Biofotónica"}]
+    grupos: [{nombre: "Centro Láser", url: "https://blogs.upm.es/centrolaserupm/"}, {nombre: "GI Ingeniería y Aplicaciones del Láser", url: "https://www.upm.es/recursosidi/map/grupo-de-investigacion-en-ingenieria-y-aplicaciones-del-laser/"}, {nombre: "GI Óptica, Fotónica y Biofotónica"}]
